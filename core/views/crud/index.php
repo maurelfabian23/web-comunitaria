@@ -2,15 +2,14 @@
 /** @var array $def @var array $items @var string $q @var array $filtros @var int $pagina @var int $total @var int $porPagina @var bool $puedeGestionar */
 $t = $def['tarjeta'];
 $campos = $def['campos'];
-$mostrarFiltro = !empty($def['filtros']);
 ?>
 <div class="encabezado-pagina">
     <h1><?= e($def['plural']) ?></h1>
     <?php if ($puedeGestionar): ?>
         <div class="acciones">
-            <a class="btn" href="<?= e(url($feature . '/nuevo')) ?>">+ <?= e($def['etiquetaNuevo']) ?></a>
+            <a class="btn" href="<?= e(url($feature . '/nuevo')) ?>"><?= icono('mas') ?> <?= e($def['etiquetaNuevo']) ?></a>
             <?php foreach ($def['extras'] ?? [] as [$textoExtra, $rutaExtra, $paramsExtra]): ?>
-                <a class="btn btn-claro" href="<?= e(url($rutaExtra, $paramsExtra)) ?>"><?= e($textoExtra) ?></a>
+                <a class="btn btn-claro" data-sin-boost href="<?= e(url($rutaExtra, $paramsExtra)) ?>"><?= icono('descargar') ?> <?= e($textoExtra) ?></a>
             <?php endforeach; ?>
         </div>
     <?php endif; ?>
@@ -29,7 +28,7 @@ $mostrarFiltro = !empty($def['filtros']);
             <?php endforeach; ?>
         </select>
     <?php endforeach; ?>
-    <button class="btn" type="submit">Buscar</button>
+    <button class="btn" type="submit"><?= icono('buscar') ?> Buscar</button>
 </form>
 
 <?php if (!$items): ?>
@@ -37,8 +36,13 @@ $mostrarFiltro = !empty($def['filtros']);
 <?php else: ?>
     <p class="conteo"><?= (int)$total ?> resultado<?= $total === 1 ? '' : 's' ?></p>
     <ul class="tarjetas">
-        <?php foreach ($items as $item): ?>
-            <li class="tarjeta">
+        <?php foreach ($items as $item):
+            // Franja de color de la tarjeta según un campo (p. ej. el estado): ok / info / alerta
+            $acento = '';
+            if (!empty($def['acento'])) {
+                $acento = $def['acento']['mapa'][$item[$def['acento']['campo']] ?? ''] ?? '';
+            } ?>
+            <li class="tarjeta<?= $acento !== '' ? ' tarjeta--' . e($acento) : '' ?>">
                 <a href="<?= e(url($feature . '/ver', ['id' => $item[$def['pk']]])) ?>">
                     <h2><?= e($item[$t['titulo']]) ?></h2>
                     <?php if (!empty($t['insignias'])): ?>

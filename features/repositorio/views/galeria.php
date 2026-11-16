@@ -26,7 +26,7 @@
         <?php foreach ($items as $m): ?>
             <li class="galeria-item">
                 <?php if ($m['tipoArchivo'] === 'Imagen'): ?>
-                    <a href="<?= e(url('repositorio/multimediaArchivo', ['id' => $m['idMultimedia']])) ?>">
+                    <a data-sin-boost href="<?= e(url('repositorio/multimediaArchivo', ['id' => $m['idMultimedia']])) ?>">
                         <img src="<?= e(url('repositorio/multimediaArchivo', ['id' => $m['idMultimedia'], 'mini' => 1])) ?>"
                              alt="<?= e($m['titulo']) ?>" loading="lazy" decoding="async">
                     </a>

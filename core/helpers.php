@@ -131,6 +131,13 @@ function paginacion(int $total, int $pagina, int $porPagina, string $ruta, array
     return $html . '</nav>';
 }
 
+/** Icono del sprite assets/img/iconos.svg (decorativo: lleva aria-hidden). */
+function icono(string $nombre, string $clase = '', int $tam = 20): string
+{
+    return '<svg class="ico' . ($clase !== '' ? ' ' . e($clase) : '') . '" width="' . $tam . '" height="' . $tam
+        . '" aria-hidden="true" focusable="false"><use href="' . e(asset('img/iconos.svg')) . '#' . e($nombre) . '"/></svg>';
+}
+
 /** Campo oculto "r" para formularios GET (la ruta viaja en la query string). */
 function campo_ruta(string $ruta): string
 {

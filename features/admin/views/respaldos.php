@@ -45,7 +45,7 @@
                 <td data-label="Tamaño"><?= $r['estado'] === 'Exitoso' ? e(bytes_legibles((int)$r['tamano'])) : '—' ?></td>
                 <td class="celda-acciones">
                     <?php if ($r['disponible']): ?>
-                        <a class="btn btn-claro" href="<?= e(url('admin/respaldoDescargar', ['id' => $r['idRespaldo']])) ?>">Descargar</a>
+                        <a class="btn btn-claro" data-sin-boost href="<?= e(url('admin/respaldoDescargar', ['id' => $r['idRespaldo']])) ?>">Descargar</a>
                     <?php elseif ($r['estado'] === 'Exitoso'): ?>
                         <small>Archivo ya eliminado</small>
                     <?php endif; ?>

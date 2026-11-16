@@ -14,13 +14,14 @@ foreach ($campos as $nombre => $c):
     $error = $errores[$nombre] ?? null;
     $ayuda = $c['ayuda'] ?? null;
     $describe = trim(($ayuda ? "ayuda_$nombre " : '') . ($error ? "error_$nombre" : ''));
+    $ancho = $tipo === 'textarea' || !empty($c['ancho']) || ($tipo === 'text' && ($c['max'] ?? 0) >= 150);
     $attrs = ($error ? ' aria-invalid="true"' : '')
         . ($describe !== '' ? ' aria-describedby="' . e($describe) . '"' : '')
         . (!empty($c['requerido']) ? ' required' : '');
 ?>
-    <div class="campo<?= $error ? ' campo-error' : '' ?>">
+    <div class="campo<?= $error ? ' campo-error' : '' ?><?= $ancho ? ' campo--ancho' : '' ?>">
         <label for="<?= e($idCampo) ?>">
-            <?= e($c['etiqueta'] ?? $nombre) ?><?= !empty($c['requerido']) ? ' <span class="req" title="Obligatorio">*</span>' : '' ?>
+            <?= e($c['etiqueta'] ?? $nombre) ?><?= !empty($c['requerido']) ? ' <span class="req" aria-hidden="true">*</span><span class="solo-lectores"> (obligatorio)</span>' : '' ?>
         </label>
 
         <?php if ($tipo === 'textarea'): ?>
@@ -46,6 +47,6 @@ foreach ($campos as $nombre => $c):
         <?php endif; ?>
 
         <?php if ($ayuda): ?><p class="ayuda" id="ayuda_<?= e($nombre) ?>"><?= e($ayuda) ?></p><?php endif; ?>
-        <?php if ($error): ?><p class="error-texto" id="error_<?= e($nombre) ?>"><?= e($error) ?></p><?php endif; ?>
+        <?php if ($error): ?><p class="error-texto" id="error_<?= e($nombre) ?>"><?= icono('alerta', '', 18) ?><span><?= e($error) ?></span></p><?php endif; ?>
     </div>
 <?php endforeach; ?>

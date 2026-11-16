@@ -43,9 +43,9 @@
                 <p class="tarjeta-fecha"><?= e(fecha($d['fechaCarga'])) ?> · <?= e(strtoupper(pathinfo($d['nombreOriginal'], PATHINFO_EXTENSION))) ?> · <?= e(bytes_legibles((int)$d['tamano'])) ?></p>
                 <div class="acciones">
                     <?php if ($verEnLinea): ?>
-                        <a class="btn" href="<?= e(url('repositorio/documentoArchivo', ['id' => $d['idDocumento']])) ?>">Ver</a>
+                        <a class="btn" data-sin-boost href="<?= e(url('repositorio/documentoArchivo', ['id' => $d['idDocumento']])) ?>">Ver</a>
                     <?php endif; ?>
-                    <a class="btn btn-claro" href="<?= e(url('repositorio/documentoArchivo', ['id' => $d['idDocumento'], 'descargar' => 1])) ?>">Descargar</a>
+                    <a class="btn btn-claro" data-sin-boost href="<?= e(url('repositorio/documentoArchivo', ['id' => $d['idDocumento'], 'descargar' => 1])) ?>">Descargar</a>
                     <?php if ($puedeGestionar): ?>
                         <form method="post" action="<?= e(url('repositorio/documentoEliminar')) ?>" class="form-en-linea"
                               data-confirmar="¿Eliminar este documento? Esta acción no se puede deshacer.">

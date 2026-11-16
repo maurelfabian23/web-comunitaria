@@ -4,7 +4,7 @@
 <p class="migas"><a href="<?= e(url('censo/ver', ['id' => $familia['idCenso']])) ?>">&larr; <?= e($familia['nombreFamilia']) ?></a></p>
 <h1><?= $id > 0 ? 'Editar persona' : 'Agregar persona' ?></h1>
 
-<form method="post" action="<?= e(url('censo/personaGuardar')) ?>" class="formulario">
+<form method="post" action="<?= e(url('censo/personaGuardar')) ?>" class="formulario formulario--ancho">
     <?= Csrf::campo() ?>
     <input type="hidden" name="id" value="<?= (int)$id ?>">
     <input type="hidden" name="idCenso" value="<?= (int)$familia['idCenso'] ?>">
@@ -13,7 +13,9 @@
         <div class="aviso aviso-error" role="alert">Revisa los campos marcados: hay datos que corregir.</div>
     <?php endif; ?>
 
-    <?php include ROOT . '/core/views/crud/_campos.php'; ?>
+    <div class="campos-2">
+        <?php include ROOT . '/core/views/crud/_campos.php'; ?>
+    </div>
 
     <div class="acciones">
         <button class="btn" type="submit">Guardar</button>

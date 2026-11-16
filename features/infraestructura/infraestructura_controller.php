@@ -12,11 +12,11 @@ class InfraestructuraController extends CrudController
             'permiso'  => 'contenido.gestionar',
             'campos'   => [
                 'nombre'      => ['etiqueta' => 'Nombre', 'tipo' => 'text', 'requerido' => true, 'max' => 150],
+                'ubicacion'   => ['etiqueta' => 'Ubicación', 'tipo' => 'text', 'requerido' => true, 'max' => 255],
                 'tipo'        => ['etiqueta' => 'Tipo', 'tipo' => 'select', 'requerido' => true, 'opciones' => [
                     'Edificio' => 'Edificio', 'Tetra' => 'Tetra', 'Escuela' => 'Escuela', 'PostaSalud' => 'Posta de salud',
                     'AreaVerde' => 'Área verde', 'Servicio' => 'Servicio', 'Otro' => 'Otro',
                 ]],
-                'ubicacion'   => ['etiqueta' => 'Ubicación', 'tipo' => 'text', 'requerido' => true, 'max' => 255],
                 'estado'      => ['etiqueta' => 'Estado', 'tipo' => 'select', 'requerido' => true, 'defecto' => 'Bueno', 'opciones' => [
                     'Excelente' => 'Excelente', 'Bueno' => 'Bueno', 'Deteriorado' => 'Deteriorado', 'En Mantenimiento' => 'En mantenimiento',
                 ]],
@@ -24,6 +24,7 @@ class InfraestructuraController extends CrudController
             ],
             'tarjeta'  => ['titulo' => 'nombre', 'insignias' => ['tipo', 'estado'], 'lineas' => ['ubicacion']],
             'filtros'  => ['tipo', 'estado'],
+            'acento'   => ['campo' => 'estado', 'mapa' => ['Excelente' => 'ok', 'Bueno' => 'ok', 'En Mantenimiento' => 'info', 'Deteriorado' => 'alerta']],
             'fecha'    => 'fechaActualizacion',
         ];
     }

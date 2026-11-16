@@ -15,16 +15,16 @@ $fallo = $ultimoIntento && $ultimoIntento['estado'] === 'Fallido';
 <?php endif; ?>
 
 <ul class="cifras">
-    <li class="cifra"><span class="cifra-numero"><?= (int)$totalUsuarios ?></span><span class="cifra-texto">usuarios registrados</span></li>
-    <li class="cifra"><span class="cifra-numero"><?= $familias ?></span><span class="cifra-texto">familias en el censo</span></li>
-    <li class="cifra"><span class="cifra-numero"><?= $documentos ?></span><span class="cifra-texto">documentos</span></li>
+    <li class="cifra"><span class="cifra-ico"><?= icono('usuario', '', 26) ?></span><div><span class="cifra-numero"><?= (int)$totalUsuarios ?></span><span class="cifra-texto">usuarios registrados</span></div></li>
+    <li class="cifra"><span class="cifra-ico"><?= icono('casa', '', 26) ?></span><div><span class="cifra-numero"><?= $familias ?></span><span class="cifra-texto">familias en el censo</span></div></li>
+    <li class="cifra"><span class="cifra-ico"><?= icono('documento', '', 26) ?></span><div><span class="cifra-numero"><?= $documentos ?></span><span class="cifra-texto">documentos</span></div></li>
 </ul>
 
 <ul class="accesos">
-    <li><a class="acceso" href="<?= e(url('admin/usuarios')) ?>"><strong>Usuarios y perfiles</strong><span>Asignar voceros, activar o desactivar cuentas, restablecer claves.</span></a></li>
-    <li><a class="acceso" href="<?= e(url('admin/respaldos')) ?>"><strong>Respaldos</strong><span>
-        <?= $ultimoRespaldo ? 'Último: ' . e(fecha($ultimoRespaldo['fecha'], true)) : 'Sin respaldos todavía' ?></span></a></li>
-    <li><a class="acceso" href="<?= e(url('admin/bitacora')) ?>"><strong>Bitácora de actividad</strong><span>Quién hizo qué y cuándo.</span></a></li>
+    <li><a class="acceso" href="<?= e(url('admin/usuarios')) ?>"><span class="acceso-ico"><?= icono('personas', '', 26) ?></span><span class="acceso-texto"><strong>Usuarios y perfiles</strong><span>Asignar voceros, activar o desactivar cuentas, restablecer claves.</span></span></a></li>
+    <li><a class="acceso" href="<?= e(url('admin/respaldos')) ?>"><span class="acceso-ico"><?= icono('respaldo', '', 26) ?></span><span class="acceso-texto"><strong>Respaldos</strong><span>
+        <?= $ultimoRespaldo ? 'Último: ' . e(fecha($ultimoRespaldo['fecha'], true)) : 'Sin respaldos todavía' ?></span></span></a></li>
+    <li><a class="acceso" href="<?= e(url('admin/bitacora')) ?>"><span class="acceso-ico"><?= icono('documento', '', 26) ?></span><span class="acceso-texto"><strong>Bitácora de actividad</strong><span>Quién hizo qué y cuándo.</span></span></a></li>
 </ul>
 
 <section class="panel-datos">

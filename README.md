@@ -45,7 +45,7 @@ core/                Núcleo compartido: Router, Controller, CrudController/Crud
 features/<modulo>/   Cada módulo con su controlador, modelo(s) y vistas (views/)
   auth  inicio  historia  censo  infraestructura  organizaciones
   emprendimientos  noticias  repositorio  busqueda  admin
-assets/              main.css (variables de la paleta oficial) y app.js (mejoras opcionales)
+assets/              main.css (paleta oficial, componentes), app.js y navegacion.js (mejoras opcionales), img/ (emblema, iconos)
 database/            schema.sql, seed.sql
 storage/             uploads/ y backups/ (protegidos por .htaccess; solo se sirven vía PHP)
 cron/respaldo.php    Respaldo por consola
@@ -64,6 +64,14 @@ no se modifica código existente.
   y `creadoPor` en las tablas de contenido. `respaldo` registra archivo, tamaño y mensaje de error.
 - Cada módulo agrupa varias vistas en `views/` en lugar de un único `*_view.php`.
 
+## Navegación sin recarga
+Al cambiar de pantalla, `assets/js/navegacion.js` pide la página en segundo plano y reemplaza solo el contenido
+(sin parpadeo, con barra de carga, historial y scroll correctos). Es una **mejora progresiva**: sin JavaScript, o si algo falla,
+los enlaces y formularios funcionan como siempre. Reglas para quien programe:
+- Los enlaces que devuelven un **archivo** (PDF, zip, CSV, imagen completa) llevan `data-sin-boost`.
+- El JavaScript propio de una pantalla se reinicia escuchando el evento `pagina:cargada` (el `<body>` se reemplaza).
+- Los `<script>` van en `<head>` (ver `core/views/layout.php`), nunca en el `<body>`.
+
 ## Seguridad (resumen)
 
 Consultas preparadas (PDO) con listas blancas de columnas · claves con `password_hash` · bloqueo tras 5 intentos fallidos ·
@@ -78,6 +86,13 @@ Cada respaldo es un `.zip` con `base_de_datos.sql` y los archivos subidos. Se cr
 se conservan los 8 últimos y el administrador puede crearlos y descargarlos en **Administración → Respaldos**.
 **Descargue copias con regularidad y guárdelas fuera del servidor**: un respaldo que vive solo en el mismo servidor
 se perdería con él. Restaurar: importar `base_de_datos.sql` en phpMyAdmin y copiar `archivos/` a `storage/uploads/`.
+
+## Guías para el equipo (skills de Claude Code)
+En `.claude/skills/` hay tres guías que Claude Code carga solo cuando el trabajo lo requiere:
+- `experiencia-usuario-comunitaria` — diseño, accesibilidad, formularios, lenguaje y rendimiento móvil.
+- `arquitectura-solid-feature-first` — estructura por módulos, SOLID y receta (con plantilla) para agregar un módulo nuevo.
+- `ciberseguridad-web-comunitaria` — controles de seguridad existentes, qué no romper y recetas de pruebas.
+Funcionan también como documentación para el equipo: léanlas antes de cambiar cosas sensibles.
 
 ## Notas operativas
 

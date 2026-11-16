@@ -14,23 +14,23 @@ class InicioController extends Controller
         ], null);
     }
 
-    /** @return array<int, array{0:string,1:string,2:string}>  [ruta, título, descripción] */
+    /** @return array<int, array{0:string,1:string,2:string}>  [ruta, título, descripción, icono] */
     private function accesos(callable $puedeVer): array
     {
         $todos = [
-            ['historia', 'historia/index', 'Nuestra historia', 'Cómo nació la urbanización.'],
-            [null, 'censo/estadisticas', 'Estadísticas', 'Familias, habitantes y edades.'],
-            ['infraestructura', 'infraestructura/index', 'Infraestructura', 'Edificios, escuela, posta de salud y servicios.'],
-            ['organizaciones', 'organizaciones/index', 'Organizaciones', 'Consejo comunal y comités.'],
-            ['emprendimientos', 'emprendimientos/index', 'Emprendimientos', 'Comercios y servicios de los vecinos.'],
-            ['noticias', 'noticias/index', 'Noticias y comunicados', 'Lo último de la comunidad.'],
-            ['repositorio', 'repositorio/index', 'Documentos', 'Actas, comunicados e informes.'],
-            ['repositorio', 'repositorio/galeria', 'Galería', 'Fotos y videos.'],
+            ['historia', 'historia/index', 'Nuestra historia', 'Cómo nació la urbanización.', 'historia'],
+            [null, 'censo/estadisticas', 'Estadísticas', 'Familias, habitantes y edades.', 'grafico'],
+            ['infraestructura', 'infraestructura/index', 'Infraestructura', 'Edificios, escuela, posta de salud y servicios.', 'edificio'],
+            ['organizaciones', 'organizaciones/index', 'Organizaciones', 'Consejo comunal y comités.', 'personas'],
+            ['emprendimientos', 'emprendimientos/index', 'Emprendimientos', 'Comercios y servicios de los vecinos.', 'tienda'],
+            ['noticias', 'noticias/index', 'Noticias y comunicados', 'Lo último de la comunidad.', 'megafono'],
+            ['repositorio', 'repositorio/index', 'Documentos', 'Actas, comunicados e informes.', 'documento'],
+            ['repositorio', 'repositorio/galeria', 'Galería', 'Fotos y videos.', 'foto'],
         ];
         $salida = [];
-        foreach ($todos as [$modulo, $ruta, $titulo, $texto]) {
+        foreach ($todos as [$modulo, $ruta, $titulo, $texto, $icono]) {
             if ($modulo === null || $puedeVer($modulo)) {
-                $salida[] = [$ruta, $titulo, $texto];
+                $salida[] = [$ruta, $titulo, $texto, $icono];
             }
         }
         return $salida;

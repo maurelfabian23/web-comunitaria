@@ -22,7 +22,7 @@
             <ul class="resultados">
                 <?php foreach ($g['items'] as $it): ?>
                     <li>
-                        <a href="<?= e($it['url']) ?>"><strong><?= e($it['titulo']) ?></strong></a>
+                        <a href="<?= e($it['url']) ?>"<?= strpos($it['url'], 'documentoArchivo') !== false ? ' data-sin-boost' : '' ?>><strong><?= e($it['titulo']) ?></strong></a>
                         <?php if ($it['extracto'] !== ''): ?><span><?= e($it['extracto']) ?></span><?php endif; ?>
                     </li>
                 <?php endforeach; ?>

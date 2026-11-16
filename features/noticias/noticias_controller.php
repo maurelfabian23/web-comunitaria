@@ -20,6 +20,7 @@ class NoticiasController extends CrudController
             ],
             'tarjeta'  => ['titulo' => 'titulo', 'insignias' => ['tipo'], 'extracto' => 'contenido'],
             'filtros'  => ['tipo'],
+            'acento'   => ['campo' => 'tipo', 'mapa' => ['Noticia' => 'info', 'Comunicado' => 'alerta']],
             'fecha'    => 'fechaPublicacion',
         ];
     }

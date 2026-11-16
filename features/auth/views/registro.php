@@ -26,7 +26,20 @@ $campos = [
             <label for="sitio_web">No llenes este campo</label>
             <input id="sitio_web" name="sitio_web" type="text" tabindex="-1" autocomplete="off">
         </div>
-        <?php include ROOT . '/core/views/crud/_campos.php'; ?>
+        <?php
+        $todos = $campos;
+        $grupos = [
+            'Tus datos'             => ['nombre', 'cedula', 'correo'],
+            'Tu acceso'             => ['clave', 'clave2'],
+            'Si olvidas tu clave'   => ['preguntaSeguridad', 'respuestaSeguridad'],
+        ];
+        foreach ($grupos as $titulo => $claves):
+            $campos = array_intersect_key($todos, array_flip($claves)); ?>
+            <fieldset class="grupo-campos">
+                <legend><?= e($titulo) ?></legend>
+                <?php include ROOT . '/core/views/crud/_campos.php'; ?>
+            </fieldset>
+        <?php endforeach; ?>
         <button class="btn btn-bloque" type="submit">Crear mi cuenta</button>
     </form>
 

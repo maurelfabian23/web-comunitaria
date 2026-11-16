@@ -19,13 +19,13 @@ $pl = static fn($n, $singular, $plural) => ((int)$n === 1 ? $singular : $plural)
     <p class="vacio">El censo todavía está en proceso de carga. Pronto verás aquí las cifras de la comunidad.</p>
 <?php else: ?>
     <ul class="cifras">
-        <li class="cifra"><span class="cifra-numero"><?= $nf($familias) ?></span><span class="cifra-texto">familias registradas</span></li>
-        <li class="cifra"><span class="cifra-numero"><?= $nf($habitantes) ?></span><span class="cifra-texto">habitantes</span></li>
+        <li class="cifra"><span class="cifra-ico"><?= icono('casa', '', 26) ?></span><div><span class="cifra-numero"><?= $nf($familias) ?></span><span class="cifra-texto"><?= $pl($familias, 'familia registrada', 'familias registradas') ?></span></div></li>
+        <li class="cifra"><span class="cifra-ico"><?= icono('personas', '', 26) ?></span><div><span class="cifra-numero"><?= $nf($habitantes) ?></span><span class="cifra-texto"><?= $pl($habitantes, 'habitante', 'habitantes') ?></span></div></li>
     </ul>
 
     <section class="panel-datos">
         <h2>Por tipo de vivienda</h2>
-        <ul class="barras">
+        <ul class="barras barras--azul">
             <?php foreach ($viviendas as $v): ?>
                 <li>
                     <label for="viv_<?= e($v['tipoVivienda']) ?>">
@@ -58,7 +58,7 @@ $pl = static fn($n, $singular, $plural) => ((int)$n === 1 ? $singular : $plural)
         <?php if ($totalEdades === 0): ?>
             <p class="vacio">Aún no hay personas registradas con su fecha de nacimiento.</p>
         <?php else: ?>
-            <ul class="barras">
+            <ul class="barras barras--medio">
                 <?php foreach ($etiquetasEdad as $clave => $texto): ?>
                     <li>
                         <label for="edad_<?= e($clave) ?>">
