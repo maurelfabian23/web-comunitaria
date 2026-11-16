@@ -1,0 +1,25 @@
+# Sitio comunitario - configuración de Apache (hosting compartido)
+Options -Indexes
+DirectoryIndex index.php
+
+# Nunca servir archivos internos
+<FilesMatch "(^\.ht|\.(md|sql|ini|json|lock|log|sh|gitignore|gitkeep|php~)$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Compresión y caché de recursos estáticos (ahorra datos móviles)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript text/plain
+</IfModule>
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 30 days"
+    ExpiresByType application/javascript "access plus 30 days"
+    ExpiresByType image/png "access plus 30 days"
+</IfModule>

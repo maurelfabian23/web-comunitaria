@@ -1,0 +1,8 @@
+# Credenciales y datos del servidor: nunca al repositorio
+config/config.local.php
+storage/uploads/documentos/*
+storage/uploads/multimedia/*
+storage/backups/*
+!.gitkeep
+*.log
+.DS_Store
