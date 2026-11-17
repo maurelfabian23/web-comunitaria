@@ -44,7 +44,7 @@ class AdminController extends Controller
             'ultimoRespaldo' => $ultimo,
             'ultimoIntento' => $ultimoIntento,
             'vencido'       => RespaldoService::estaVencido(),
-            'actividad'     => (new BitacoraModel())->listar('', 8, 0),
+            'actividad'     => (new BitacoraModel())->listar('', 8, 0, ['login']),
         ], 'Administración');
     }
 

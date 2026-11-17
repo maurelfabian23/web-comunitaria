@@ -48,7 +48,8 @@ $cuenta = static function (string $variante) use ($usuario): void { ?>
             <a class="btn btn-secundario" href="<?= e(url('auth/registro')) ?>">Registrarme</a>
         <?php else: ?>
             <a class="cuenta-usuario" href="<?= e(url('auth/cuenta')) ?>">
-                <?= e($usuario->nombre()) ?><small><?= e($usuario->etiquetaRol()) ?></small>
+                <span class="cuenta-avatar" aria-hidden="true"><?= e(mb_strtoupper(mb_substr(trim($usuario->nombre()), 0, 1))) ?></span>
+                <span class="cuenta-datos"><span class="cuenta-nombre"><?= e($usuario->nombre()) ?></span><span class="cuenta-rol"><?= e($usuario->etiquetaRol()) ?></span></span>
             </a>
             <form method="post" action="<?= e(url('auth/salir')) ?>" class="form-en-linea">
                 <?= Csrf::campo() ?>

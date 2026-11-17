@@ -143,3 +143,43 @@ function campo_ruta(string $ruta): string
 {
     return '<input type="hidden" name="r" value="' . e($ruta) . '">';
 }
+
+/**
+ * Frase legible para una fila de la bitácora, en HTML ya escapado.
+ * Ej.: «<strong>Ana</strong> creó noticia «Jornada de limpieza»».
+ */
+function bitacora_frase(array $fila): string
+{
+    static $verbos = [
+        'crear' => 'creó', 'editar' => 'editó', 'eliminar' => 'eliminó', 'exportar' => 'exportó',
+        'registro' => 'se registró', 'instalacion' => 'instaló el sistema', 'login' => 'inició sesión',
+        'login_fallido' => 'intento de ingreso fallido', 'clave_cambiada' => 'cambió su clave',
+        'clave_restablecida' => 'recuperó su clave', 'restablecer_clave' => 'restableció la clave de',
+        'cambiar_rol' => 'cambió el perfil de', 'activar' => 'activó la cuenta de',
+        'desactivar' => 'desactivó la cuenta de', 'respaldo' => 'generó un respaldo',
+        'descargar_respaldo' => 'descargó el respaldo',
+    ];
+    static $entidades = [
+        'historia' => 'reseña histórica', 'censo' => 'familia del censo', 'censo_persona' => 'persona del censo',
+        'infraestructura' => 'obra de infraestructura', 'emprendimientos' => 'emprendimiento',
+        'organizaciones' => 'organización', 'noticias' => 'noticia', 'documento' => 'documento',
+        'multimedia' => 'foto o video', 'usuarios' => 'usuario',
+    ];
+    // Acciones cuyo verbo ya nombra el objeto: no se repite la entidad.
+    static $sinEntidad = ['registro', 'instalacion', 'login', 'login_fallido', 'clave_cambiada', 'clave_restablecida',
+        'restablecer_clave', 'cambiar_rol', 'activar', 'desactivar', 'respaldo', 'descargar_respaldo'];
+
+    $accion = (string)($fila['accion'] ?? '');
+    $entidad = (string)($fila['entidad'] ?? '');
+    $detalle = trim((string)($fila['detalle'] ?? ''));
+    $quien = $fila['usuario'] ?? (str_starts_with($accion, 'respaldo') ? 'Sistema' : 'Visitante');
+
+    $texto = '<strong>' . e($quien) . '</strong> ' . e($verbos[$accion] ?? str_replace('_', ' ', $accion));
+    if ($entidad !== '' && !in_array($accion, $sinEntidad, true)) {
+        $texto .= ' ' . e($entidades[$entidad] ?? $entidad);
+    }
+    if ($detalle !== '') {
+        $texto .= ' «' . e(texto_corto($detalle, 70)) . '»';
+    }
+    return $texto;
+}

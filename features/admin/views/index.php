@@ -14,38 +14,41 @@ $fallo = $ultimoIntento && $ultimoIntento['estado'] === 'Fallido';
     </div>
 <?php endif; ?>
 
-<ul class="cifras">
+<ul class="cifras cifras--3">
     <li class="cifra"><span class="cifra-ico"><?= icono('usuario', '', 26) ?></span><div><span class="cifra-numero"><?= (int)$totalUsuarios ?></span><span class="cifra-texto">usuarios registrados</span></div></li>
     <li class="cifra"><span class="cifra-ico"><?= icono('casa', '', 26) ?></span><div><span class="cifra-numero"><?= $familias ?></span><span class="cifra-texto">familias en el censo</span></div></li>
     <li class="cifra"><span class="cifra-ico"><?= icono('documento', '', 26) ?></span><div><span class="cifra-numero"><?= $documentos ?></span><span class="cifra-texto">documentos</span></div></li>
 </ul>
 
-<ul class="accesos">
+<ul class="accesos accesos--3">
     <li><a class="acceso" href="<?= e(url('admin/usuarios')) ?>"><span class="acceso-ico"><?= icono('personas', '', 26) ?></span><span class="acceso-texto"><strong>Usuarios y perfiles</strong><span>Asignar voceros, activar o desactivar cuentas, restablecer claves.</span></span></a></li>
     <li><a class="acceso" href="<?= e(url('admin/respaldos')) ?>"><span class="acceso-ico"><?= icono('respaldo', '', 26) ?></span><span class="acceso-texto"><strong>Respaldos</strong><span>
         <?= $ultimoRespaldo ? 'Último: ' . e(fecha($ultimoRespaldo['fecha'], true)) : 'Sin respaldos todavía' ?></span></span></a></li>
     <li><a class="acceso" href="<?= e(url('admin/bitacora')) ?>"><span class="acceso-ico"><?= icono('documento', '', 26) ?></span><span class="acceso-texto"><strong>Bitácora de actividad</strong><span>Quién hizo qué y cuándo.</span></span></a></li>
 </ul>
 
-<section class="panel-datos">
-    <h2>Usuarios por perfil</h2>
-    <ul class="lista-simple">
-        <?php foreach ($roles as $clave => $texto): ?>
-            <li><?= e($texto) ?>: <strong><?= (int)($porRol[$clave] ?? 0) ?></strong></li>
-        <?php endforeach; ?>
-    </ul>
-</section>
-
-<section class="panel-datos">
-    <h2>Actividad reciente</h2>
-    <?php if (!$actividad): ?>
-        <p class="vacio">Sin actividad registrada.</p>
-    <?php else: ?>
+<div class="paneles-2">
+    <section class="panel-datos">
+        <h2>Usuarios por perfil</h2>
         <ul class="lista-simple">
-            <?php foreach ($actividad as $a): ?>
-                <li><small><?= e(fecha($a['fecha'], true)) ?></small> — <strong><?= e($a['usuario'] ?? 'Visitante') ?></strong>:
-                    <?= e($a['accion']) ?><?= $a['entidad'] ? ' · ' . e($a['entidad']) : '' ?><?= $a['detalle'] ? ' (' . e(texto_corto($a['detalle'], 60)) . ')' : '' ?></li>
+            <?php foreach ($roles as $clave => $texto): ?>
+                <li><?= e($texto) ?>: <strong><?= (int)($porRol[$clave] ?? 0) ?></strong></li>
             <?php endforeach; ?>
         </ul>
-    <?php endif; ?>
-</section>
+    </section>
+
+    <section class="panel-datos">
+        <h2>Actividad reciente</h2>
+        <?php if (!$actividad): ?>
+            <p class="vacio">Sin actividad registrada.</p>
+        <?php else: ?>
+            <ol class="actividad">
+                <?php foreach ($actividad as $a): ?>
+                    <li><time datetime="<?= e((string)$a['fecha']) ?>"><?= e(fecha($a['fecha'], true)) ?></time>
+                        <span><?= bitacora_frase($a) ?></span></li>
+                <?php endforeach; ?>
+            </ol>
+            <p class="actividad-mas"><a href="<?= e(url('admin/bitacora')) ?>">Ver toda la bitácora &rarr;</a></p>
+        <?php endif; ?>
+    </section>
+</div>

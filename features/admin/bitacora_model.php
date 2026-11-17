@@ -22,10 +22,11 @@ class BitacoraModel extends Model
         }
     }
 
-    public function listar(string $q, int $limite, int $desplazamiento): array
+    /** @param string[] $excluir acciones que no se listan (p. ej. ['login'] en el panel). */
+    public function listar(string $q, int $limite, int $desplazamiento, array $excluir = []): array
     {
         $params = [];
-        $where = $this->condicion($q, $params);
+        $where = $this->condicion($q, $params, $excluir);
         return $this->filas(
             'SELECT b.*, u.nombre AS usuario FROM bitacora b LEFT JOIN usuarios u ON u.idUsuario = b.idUsuario'
             . $where . ' ORDER BY b.idBitacora DESC LIMIT ' . max(1, $limite) . ' OFFSET ' . max(0, $desplazamiento),
@@ -43,14 +44,19 @@ class BitacoraModel extends Model
         );
     }
 
-    private function condicion(string $q, array &$params): string
+    private function condicion(string $q, array &$params, array $excluir = []): string
     {
-        $q = trim($q);
-        if ($q === '') {
-            return '';
+        $cond = [];
+        foreach (array_values($excluir) as $i => $accion) {
+            $cond[] = 'b.accion <> :x' . $i;
+            $params['x' . $i] = (string)$accion;
         }
-        $like = '%' . addcslashes($q, '\\%_') . '%';
-        $params = ['q0' => $like, 'q1' => $like, 'q2' => $like, 'q3' => $like];
-        return ' WHERE (b.accion LIKE :q0 OR b.entidad LIKE :q1 OR b.detalle LIKE :q2 OR u.nombre LIKE :q3)';
+        $q = trim($q);
+        if ($q !== '') {
+            $like = '%' . addcslashes($q, '\\%_') . '%';
+            $params += ['q0' => $like, 'q1' => $like, 'q2' => $like, 'q3' => $like];
+            $cond[] = '(b.accion LIKE :q0 OR b.entidad LIKE :q1 OR b.detalle LIKE :q2 OR u.nombre LIKE :q3)';
+        }
+        return $cond ? ' WHERE ' . implode(' AND ', $cond) : '';
     }
 }

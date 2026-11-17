@@ -22,6 +22,17 @@ pensado para **hosting compartido** y para celulares de gama baja con datos móv
 
 Alternativa sin instalador: importe `database/schema.sql` (y opcionalmente `database/seed.sql`) desde phpMyAdmin.
 
+## Iniciar el sistema (desarrollo / Codespaces)
+
+Una vez instalado, para iniciar el sistema solo se ejecuta:
+
+```bash
+./iniciar.sh
+```
+
+Arranca MariaDB (si está apagada) y el servidor PHP en `http://localhost:8000`. Para otro puerto: `./iniciar.sh 8080`.
+Usa el PHP del sistema (`/usr/bin/php`), que incluye `pdo_mysql`; el PHP 8.4 de Codespaces no lo trae.
+
 ## Perfiles y permisos
 
 | Perfil | Puede |

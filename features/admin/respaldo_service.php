@@ -53,6 +53,7 @@ final class RespaldoService
             ]);
             $this->limpiarAntiguos($dir);
             self::guardarEstado(['ok' => time(), 'intento' => time()]);
+            $this->anotar($tipo, $archivo);
             return ['ok' => true, 'archivo' => $archivo, 'tamano' => $tamano, 'mensaje' => null];
         } catch (Throwable $e) {
             error_log('Fallo al generar el respaldo: ' . $e->getMessage());
@@ -66,11 +67,20 @@ final class RespaldoService
             $estado = self::leerEstado();
             $estado['intento'] = time();
             self::guardarEstado($estado);
+            $this->anotar($tipo, 'FALLIDO');
             return ['ok' => false, 'archivo' => null, 'tamano' => 0, 'mensaje' => 'No se pudo generar el respaldo. Revisa el registro de errores del servidor.'];
         } finally {
             if (is_file($sql)) {
                 @unlink($sql);
             }
+        }
+    }
+
+    /** El respaldo manual lo anota el controlador (con el usuario); el automático, aquí. */
+    private function anotar(string $tipo, string $detalle): void
+    {
+        if ($tipo === 'Automatico') {
+            (new BitacoraModel())->registrar(null, 'respaldo', 'respaldo', null, 'Automático: ' . $detalle);
         }
     }
 

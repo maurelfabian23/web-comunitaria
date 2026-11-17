@@ -14,14 +14,12 @@
 <?php else: ?>
     <p class="conteo"><?= (int)$total ?> registro<?= $total === 1 ? '' : 's' ?></p>
     <table class="tabla-responsive">
-        <thead><tr><th>Fecha</th><th>Usuario</th><th>Acción</th><th>Detalle</th><th>IP</th></tr></thead>
+        <thead><tr><th>Fecha</th><th>Actividad</th><th>IP</th></tr></thead>
         <tbody>
         <?php foreach ($items as $b): ?>
             <tr>
                 <td data-label="Fecha"><?= e(fecha($b['fecha'], true)) ?></td>
-                <td data-label="Usuario"><?= e($b['usuario'] ?? 'Visitante') ?></td>
-                <td data-label="Acción"><?= e($b['accion']) ?><?= $b['entidad'] ? ' · ' . e($b['entidad']) : '' ?></td>
-                <td data-label="Detalle"><?= e($b['detalle'] ?? '') ?></td>
+                <td data-label="Actividad"><?= bitacora_frase($b) ?></td>
                 <td data-label="IP"><?= e($b['ip'] ?? '') ?></td>
             </tr>
         <?php endforeach; ?>
