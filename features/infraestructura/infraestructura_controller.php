@@ -11,8 +11,8 @@ class InfraestructuraController extends CrudController
             'femenino' => true,
             'permiso'  => 'contenido.gestionar',
             'campos'   => [
-                'nombre'      => ['etiqueta' => 'Nombre', 'tipo' => 'text', 'requerido' => true, 'max' => 150],
-                'ubicacion'   => ['etiqueta' => 'Ubicación', 'tipo' => 'text', 'requerido' => true, 'max' => 255],
+                'nombre'      => ['etiqueta' => 'Nombre', 'tipo' => 'text', 'formato' => 'titulo', 'requerido' => true, 'max' => 150],
+                'ubicacion'   => ['etiqueta' => 'Ubicación', 'tipo' => 'text', 'formato' => 'titulo', 'requerido' => true, 'max' => 255],
                 'tipo'        => ['etiqueta' => 'Tipo', 'tipo' => 'select', 'requerido' => true, 'opciones' => [
                     'Edificio' => 'Edificio', 'Tetra' => 'Tetra', 'Escuela' => 'Escuela', 'PostaSalud' => 'Posta de salud',
                     'AreaVerde' => 'Área verde', 'Servicio' => 'Servicio', 'Otro' => 'Otro',

@@ -4,7 +4,9 @@
  *
  *   'nombre' => ['etiqueta' => 'Nombre', 'tipo' => 'text', 'requerido' => true, 'max' => 100]
  *
- * Tipos: text, textarea, tel, email, number, date, select (requiere 'opciones').
+ * Tipos: text, textarea, tel, email, cedula, number, date, select (requiere 'opciones').
+ * 'formato' (opcional, en tipo text): nombre (con 'palabras' => n), titulo, codigo. Ver core/Formato.php.
+ * tel valida teléfonos venezolanos; email exige dominio completo; cedula une "<campo>_tipo" (V/E) + "<campo>" (números).
  */
 final class Validador
 {
@@ -22,6 +24,14 @@ final class Validador
             $tipo = $c['tipo'] ?? 'text';
             $etiqueta = $c['etiqueta'] ?? $nombre;
             $valor = self::limpiar($entrada[$nombre] ?? '', $tipo === 'textarea');
+            if ($tipo === 'cedula') {
+                [$valor, $error] = Formato::cedula($entrada, $nombre, $etiqueta);
+                if ($error !== null) {
+                    $errores[$nombre] = $error;
+                    $datos[$nombre] = null;
+                    continue;
+                }
+            }
 
             if ($valor === '') {
                 if (!empty($c['requerido'])) {
@@ -32,7 +42,7 @@ final class Validador
             }
 
             $max = $c['max'] ?? (self::MAX_POR_DEFECTO[$tipo] ?? 255);
-            if (in_array($tipo, ['text', 'textarea', 'tel', 'email'], true) && mb_strlen($valor) > $max) {
+            if (in_array($tipo, ['text', 'textarea', 'tel', 'email', 'cedula'], true) && mb_strlen($valor) > $max) {
                 $errores[$nombre] = "$etiqueta no puede superar $max caracteres.";
                 continue;
             }
@@ -43,18 +53,40 @@ final class Validador
 
             switch ($tipo) {
                 case 'tel':
-                    if (!preg_match('/^[0-9+\-\s().]{7,20}$/', $valor)) {
-                        $errores[$nombre] = "$etiqueta no es un teléfono válido.";
+                    [$valor, $error] = Formato::telefono($valor, $etiqueta);
+                    if ($error !== null) {
+                        $errores[$nombre] = $error;
                         continue 2;
                     }
                     break;
 
                 case 'email':
-                    if (!filter_var($valor, FILTER_VALIDATE_EMAIL)) {
-                        $errores[$nombre] = "$etiqueta no es un correo válido.";
+                    [$valor, $error] = Formato::correo($valor, $etiqueta);
+                    if ($error !== null) {
+                        $errores[$nombre] = $error;
                         continue 2;
                     }
-                    $valor = mb_strtolower($valor);
+                    break;
+
+                case 'text':
+                    switch ($c['formato'] ?? null) {
+                        case 'nombre':
+                            [$valor, $error] = Formato::nombre($valor, $etiqueta, (int)($c['palabras'] ?? 1));
+                            break;
+                        case 'codigo':
+                            [$valor, $error] = Formato::codigo($valor, $etiqueta);
+                            break;
+                        case 'titulo':
+                            $valor = Formato::titulo($valor);
+                            $error = null;
+                            break;
+                        default:
+                            $error = null;
+                    }
+                    if ($error !== null) {
+                        $errores[$nombre] = $error;
+                        continue 2;
+                    }
                     break;
 
                 case 'number':

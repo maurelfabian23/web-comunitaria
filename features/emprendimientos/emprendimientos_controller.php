@@ -11,9 +11,9 @@ class EmprendimientosController extends CrudController
             'femenino' => false,
             'permiso'  => 'contenido.gestionar',
             'campos'   => [
-                'nombreNegocio' => ['etiqueta' => 'Nombre del negocio', 'tipo' => 'text', 'requerido' => true, 'max' => 150],
-                'propietario'   => ['etiqueta' => 'Propietario(a)', 'tipo' => 'text', 'requerido' => true, 'max' => 100],
-                'rubro'         => ['etiqueta' => 'Rubro', 'tipo' => 'text', 'requerido' => true, 'max' => 100,
+                'nombreNegocio' => ['etiqueta' => 'Nombre del negocio', 'tipo' => 'text', 'formato' => 'titulo', 'requerido' => true, 'max' => 150],
+                'propietario'   => ['etiqueta' => 'Propietario(a)', 'tipo' => 'text', 'formato' => 'nombre', 'palabras' => 2, 'requerido' => true, 'max' => 100],
+                'rubro'         => ['etiqueta' => 'Rubro', 'tipo' => 'text', 'formato' => 'titulo', 'requerido' => true, 'max' => 100,
                                     'ayuda' => 'Ejemplo: panadería, bodega, peluquería, reparación de celulares.'],
                 'contacto'      => ['etiqueta' => 'Teléfono de contacto', 'tipo' => 'tel', 'requerido' => true, 'max' => 20,
                                     'ayuda' => 'Se muestra públicamente. Pide autorización al propietario antes de publicarlo.'],

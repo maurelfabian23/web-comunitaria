@@ -75,6 +75,17 @@ no se modifica código existente.
   y `creadoPor` en las tablas de contenido. `respaldo` registra archivo, tamaño y mensaje de error.
 - Cada módulo agrupa varias vistas en `views/` en lugar de un único `*_view.php`.
 
+## Formatos de los campos
+Las reglas viven en `core/Formato.php` y se activan en la definición de cada campo (`core/Validador.php`); el servidor siempre valida y el navegador solo ayuda (`core/views/crud/_campos.php` + `assets/js/app.js`):
+- `'formato' => 'nombre'` (+ `'palabras' => 2` si exige nombre y apellido): solo letras, mayúscula inicial en cada palabra ("María de los Ángeles").
+- `'formato' => 'titulo'`: mayúscula inicial por palabra sin tocar siglas (negocios, organizaciones, ubicaciones). `'formato' => 'codigo'`: edificio/apartamento ("3-B").
+- `'tipo' => 'tel'`: teléfono venezolano de 11 dígitos, se guarda como `0414-1234567`. `'tipo' => 'email'`: minúsculas y dominio completo.
+- `'tipo' => 'cedula'`: selector V/E + solo números; se guarda como `V-12345678`.
+
+## Imágenes de la reseña histórica
+Cada sección de `resena_historica` puede llevar `imagen` (nombre base), `imagenAlt` y `imagenPie`. Los archivos están en `assets/img/historia/<imagen>-800.jpg` (y opcionalmente `-1200.jpg`).
+Las instalaciones nuevas ya lo traen; si la base de datos ya estaba instalada, ejecuta **una vez** `database/migraciones/2026-11-17_resena_imagenes.sql` (phpMyAdmin → SQL).
+
 ## Navegación sin recarga
 Al cambiar de pantalla, `assets/js/navegacion.js` pide la página en segundo plano y reemplaza solo el contenido
 (sin parpadeo, con barra de carga, historial y scroll correctos). Es una **mejora progresiva**: sin JavaScript, o si algo falla,

@@ -11,12 +11,12 @@ class OrganizacionesController extends CrudController
             'femenino' => true,
             'permiso'  => 'contenido.gestionar',
             'campos'   => [
-                'nombre'      => ['etiqueta' => 'Nombre', 'tipo' => 'text', 'requerido' => true, 'max' => 150],
+                'nombre'      => ['etiqueta' => 'Nombre', 'tipo' => 'text', 'formato' => 'titulo', 'requerido' => true, 'max' => 150],
                 'tipo'        => ['etiqueta' => 'Tipo', 'tipo' => 'select', 'requerido' => true, 'opciones' => [
                     'ConsejoComunal' => 'Consejo comunal', 'ComiteVecinal' => 'Comité vecinal', 'Educativa' => 'Educativa',
                     'Salud' => 'Salud', 'Cultural' => 'Cultural', 'Deportiva' => 'Deportiva', 'Otra' => 'Otra',
                 ]],
-                'responsable' => ['etiqueta' => 'Responsable o vocero', 'tipo' => 'text', 'max' => 100],
+                'responsable' => ['etiqueta' => 'Responsable o vocero', 'tipo' => 'text', 'formato' => 'nombre', 'palabras' => 2, 'max' => 100],
                 'contacto'    => ['etiqueta' => 'Teléfono de contacto', 'tipo' => 'tel', 'max' => 20,
                                   'ayuda' => 'Se muestra públicamente. Escribe solo un número institucional o de la persona responsable.'],
                 'descripcion' => ['etiqueta' => 'Descripción', 'tipo' => 'textarea', 'max' => 2000, 'filas' => 5],

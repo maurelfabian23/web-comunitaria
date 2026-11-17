@@ -96,8 +96,8 @@ final class AuthService
     public function registrar(array $entrada): array
     {
         $campos = [
-            'nombre'             => ['etiqueta' => 'El nombre completo', 'tipo' => 'text', 'requerido' => true, 'max' => 100, 'largoMin' => 3],
-            'cedula'             => ['etiqueta' => 'La cédula', 'tipo' => 'text', 'requerido' => true, 'max' => 15],
+            'nombre'             => ['etiqueta' => 'El nombre completo', 'tipo' => 'text', 'formato' => 'nombre', 'palabras' => 2, 'requerido' => true, 'max' => 100, 'largoMin' => 3],
+            'cedula'             => ['etiqueta' => 'La cédula', 'tipo' => 'cedula', 'requerido' => true, 'max' => 15],
             'correo'             => ['etiqueta' => 'El correo', 'tipo' => 'email', 'requerido' => true],
             'preguntaSeguridad'  => ['etiqueta' => 'La pregunta de seguridad', 'tipo' => 'select', 'requerido' => true,
                                      'opciones' => array_combine(self::PREGUNTAS, self::PREGUNTAS)],

@@ -67,6 +67,9 @@ CREATE TABLE IF NOT EXISTS resena_historica (
     titulo           VARCHAR(150) NOT NULL,
     contenido        TEXT NOT NULL,
     orden            INT NOT NULL DEFAULT 0,
+    imagen           VARCHAR(80)  NULL COMMENT 'Base del archivo en assets/img/historia/ (sin -800.jpg)',
+    imagenAlt        VARCHAR(200) NULL,
+    imagenPie        VARCHAR(200) NULL,
     creadoPor        INT NULL,
     fechaPublicacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT fk_resena_usuario FOREIGN KEY (creadoPor) REFERENCES usuarios(idUsuario) ON DELETE SET NULL

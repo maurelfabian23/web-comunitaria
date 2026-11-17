@@ -102,8 +102,8 @@ class AuthController extends Controller
     public function recuperarVerificarAction(): void
     {
         $this->exigirPost();
-        $cedula = Validador::limpiar($_POST['cedula'] ?? '');
-        $correo = Validador::limpiar($_POST['correo'] ?? '');
+        [$cedula] = Formato::cedula($_POST, 'cedula', 'La cédula');
+        $correo = mb_strtolower(Validador::limpiar($_POST['correo'] ?? ''));
 
         [$ok, $error] = $this->auth->iniciarRecuperacion($cedula, $correo);
         if (!$ok) {

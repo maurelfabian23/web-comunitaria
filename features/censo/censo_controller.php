@@ -32,11 +32,11 @@ class CensoController extends CrudController
             'permisoLectura' => 'censo.gestionar',
             'autor'          => true,
             'campos'         => [
-                'nombreFamilia'       => ['etiqueta' => 'Nombre de la familia', 'tipo' => 'text', 'requerido' => true, 'max' => 150,
+                'nombreFamilia'       => ['etiqueta' => 'Nombre de la familia', 'tipo' => 'text', 'formato' => 'nombre', 'requerido' => true, 'max' => 150,
                                           'ayuda' => 'Ejemplo: Familia Rodríguez Pérez.'],
                 'tipoVivienda'        => ['etiqueta' => 'Tipo de vivienda', 'tipo' => 'select', 'requerido' => true, 'opciones' => self::TIPOS_VIVIENDA],
-                'edificio'            => ['etiqueta' => 'N.º de edificio o tetra', 'tipo' => 'text', 'requerido' => true, 'max' => 30],
-                'apartamento'         => ['etiqueta' => 'Apartamento o módulo', 'tipo' => 'text', 'requerido' => true, 'max' => 30,
+                'edificio'            => ['etiqueta' => 'N.º de edificio o tetra', 'tipo' => 'text', 'formato' => 'codigo', 'requerido' => true, 'max' => 30],
+                'apartamento'         => ['etiqueta' => 'Apartamento o módulo', 'tipo' => 'text', 'formato' => 'codigo', 'requerido' => true, 'max' => 30,
                                           'ayuda' => 'Ejemplo: 3-B, o "planta baja" / "planta alta" en las tetras.'],
                 'cantidadMiembros'    => ['etiqueta' => 'Cantidad de miembros', 'tipo' => 'number', 'requerido' => true, 'defecto' => 1, 'min' => 1, 'max' => 40],
                 'telefonoContacto'    => ['etiqueta' => 'Teléfono de contacto', 'tipo' => 'tel', 'max' => 20],
@@ -105,13 +105,6 @@ class CensoController extends CrudController
         $familia = $this->cargar($idCenso);
 
         [$datos, $errores] = Validador::validar($this->camposPersona(), $_POST);
-        if (!isset($errores['cedula']) && $datos['cedula'] !== null) {
-            $cedula = Cedula::normalizar($datos['cedula']);
-            if ($cedula === null) {
-                $errores['cedula'] = 'La cédula no es válida. Ejemplo: V-12345678.';
-            }
-            $datos['cedula'] = $cedula;
-        }
         if ($errores) {
             $this->mostrarPersona($familia, $id, $_POST, $errores);
             return;
@@ -213,9 +206,9 @@ class CensoController extends CrudController
     private function camposPersona(): array
     {
         return [
-            'nombre'            => ['etiqueta' => 'Nombre y apellido', 'tipo' => 'text', 'requerido' => true, 'max' => 100],
-            'cedula'            => ['etiqueta' => 'Cédula', 'tipo' => 'text', 'max' => 15,
-                                    'ayuda' => 'Opcional: los niños pueden no tenerla.'],
+            'nombre'            => ['etiqueta' => 'Nombre y apellido', 'tipo' => 'text', 'formato' => 'nombre', 'palabras' => 2, 'requerido' => true, 'max' => 100],
+            'cedula'            => ['etiqueta' => 'Cédula', 'tipo' => 'cedula', 'max' => 15,
+                                    'ayuda' => 'Opcional: los niños pueden no tenerla. Solo números.'],
             'fechaNacimiento'   => ['etiqueta' => 'Fecha de nacimiento', 'tipo' => 'date', 'requerido' => true, 'noFuturo' => true],
             'sexo'              => ['etiqueta' => 'Sexo', 'tipo' => 'select', 'requerido' => true,
                                     'opciones' => ['Femenino' => 'Femenino', 'Masculino' => 'Masculino']],

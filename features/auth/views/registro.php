@@ -1,9 +1,10 @@
 <?php
 /** @var array $valores @var array $errores */
 $campos = [
-    'nombre' => ['etiqueta' => 'Nombre y apellido', 'tipo' => 'text', 'requerido' => true, 'max' => 100, 'autocomplete' => 'name'],
-    'cedula' => ['etiqueta' => 'Cédula de identidad', 'tipo' => 'text', 'requerido' => true, 'max' => 15,
-                 'ayuda' => 'Solo números. Ejemplo: 12345678'],
+    'nombre' => ['etiqueta' => 'Nombre y apellido', 'tipo' => 'text', 'formato' => 'nombre', 'palabras' => 2, 'requerido' => true, 'max' => 100, 'autocomplete' => 'name',
+                 'ayuda' => 'Se escribe con mayúscula inicial automáticamente. Ejemplo: María Pérez.'],
+    'cedula' => ['etiqueta' => 'Cédula de identidad', 'tipo' => 'cedula', 'requerido' => true, 'max' => 15,
+                 'ayuda' => 'Elige V (venezolano) o E (extranjero) y escribe solo números. Ejemplo: 12345678'],
     'correo' => ['etiqueta' => 'Correo electrónico', 'tipo' => 'email', 'requerido' => true, 'max' => 100, 'autocomplete' => 'email'],
     'clave' => ['etiqueta' => 'Clave', 'tipo' => 'password', 'requerido' => true, 'max' => 72, 'autocomplete' => 'new-password',
                 'ayuda' => 'Mínimo ' . (int)config('seguridad.clave_min', 8) . ' caracteres.'],

@@ -7,14 +7,14 @@
 
     <form method="post" action="<?= e(url('auth/recuperarVerificar')) ?>" class="formulario">
         <?= Csrf::campo() ?>
-        <div class="campo">
-            <label for="cedula">Cédula</label>
-            <input id="cedula" name="cedula" type="text" value="<?= e($valores['cedula'] ?? '') ?>" required maxlength="15" autofocus>
-        </div>
-        <div class="campo">
-            <label for="correo">Correo electrónico</label>
-            <input id="correo" name="correo" type="email" value="<?= e($valores['correo'] ?? '') ?>" required maxlength="100" autocomplete="email">
-        </div>
+        <?php
+        $campos = [
+            'cedula' => ['etiqueta' => 'Cédula', 'tipo' => 'cedula', 'requerido' => true, 'max' => 15],
+            'correo' => ['etiqueta' => 'Correo electrónico', 'tipo' => 'email', 'requerido' => true, 'max' => 100, 'autocomplete' => 'email'],
+        ];
+        $errores = [];
+        include ROOT . '/core/views/crud/_campos.php';
+        ?>
         <button class="btn btn-bloque" type="submit">Continuar</button>
     </form>
 

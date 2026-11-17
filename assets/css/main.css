@@ -368,6 +368,20 @@ input:focus, select:focus, textarea:focus { border-color: var(--azul); outline: 
 .relato-seccion { padding-bottom: 10px; border-bottom: 1px solid #eceff4; }
 .relato-seccion:last-child { border-bottom: 0; }
 .relato-seccion p { max-width: 72ch; }
+.campo-cedula { display: flex; gap: 8px; }
+.campo-cedula select { flex: none; width: 4.6rem; }
+.campo-cedula input { flex: 1; min-width: 0; }
+
+.relato-figura { margin: 0 0 16px; }
+.relato-figura img { display: block; width: 100%; height: auto; border-radius: var(--r); border: 1px solid var(--borde); box-shadow: var(--sombra-1); background: var(--azul-50); }
+.relato-figura figcaption { margin-top: 6px; color: var(--gris); font-size: .85rem; line-height: 1.4; }
+@media (min-width: 860px) {
+    .relato-seccion--figura { display: grid; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 28px; align-items: start; }
+    .relato-seccion--figura > h2 { grid-column: 1 / -1; }
+    .relato-seccion--figura > .relato-figura { grid-column: 2; grid-row: 2 / span 2; margin: 6px 0 12px; }
+    .relato-seccion--figura > .relato-texto { grid-column: 1; grid-row: 2; }
+    .relato-seccion--figura > .acciones-menores { grid-column: 1; grid-row: 3; }
+}
 
 /* ==========================================================================
    Tablas (se apilan en pantallas pequeñas)

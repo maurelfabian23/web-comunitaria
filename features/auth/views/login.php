@@ -10,7 +10,8 @@
         <div class="campo">
             <label for="identificador">Cédula o correo</label>
             <input id="identificador" name="identificador" type="text" value="<?= e($identificador) ?>"
-                   autocomplete="username" required maxlength="100" autofocus>
+                   autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="100" autofocus
+                   placeholder="12345678 o nombre@correo.com" data-formato="identificador">
         </div>
         <div class="campo">
             <label for="clave">Clave</label>
