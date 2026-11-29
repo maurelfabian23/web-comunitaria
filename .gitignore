@@ -6,3 +6,4 @@ storage/backups/*
 !.gitkeep
 *.log
 .DS_Store
+storage/.datos_ejemplo.json

@@ -75,6 +75,15 @@ no se modifica código existente.
   y `creadoPor` en las tablas de contenido. `respaldo` registra archivo, tamaño y mensaje de error.
 - Cada módulo agrupa varias vistas en `views/` en lugar de un único `*_view.php`.
 
+## Datos de ejemplo (solo desarrollo)
+Para probar el sistema con información ficticia (familias, personas, noticias, obras, organizaciones, emprendimientos y dos cuentas de prueba):
+
+```bash
+php database/datos_ejemplo.php            # carga (pide confirmar con SI); --familias=60 cambia la cantidad
+php database/datos_ejemplo.php --quitar   # borra solo lo que cargó, nunca tus datos reales
+```
+Cuentas: `vocero@ejemplo.test` y `consultor@ejemplo.test`, clave `Ejemplo-2026`. No lo uses en producción (borra `database/datos_ejemplo.php` del servidor).
+
 ## Formatos de los campos
 Las reglas viven en `core/Formato.php` y se activan en la definición de cada campo (`core/Validador.php`); el servidor siempre valida y el navegador solo ayuda (`core/views/crud/_campos.php` + `assets/js/app.js`):
 - `'formato' => 'nombre'` (+ `'palabras' => 2` si exige nombre y apellido): solo letras, mayúscula inicial en cada palabra ("María de los Ángeles").
