@@ -17,13 +17,64 @@ header('X-Frame-Options: DENY');
 header('Cache-Control: no-store');
 Sesion::iniciar();
 
-function instalador_pagina(string $titulo, string $cuerpo, int $codigo = 200): void
+/**
+ * Dibuja una pantalla del instalador y termina.
+ * Con $formulario = true el cuerpo trae su propio encabezado (diseño a dos columnas);
+ * si no, se muestra como una tarjeta centrada con el título y un sello de estado.
+ */
+function instalador_pagina(string $titulo, string $cuerpo, int $codigo = 200, bool $formulario = false): void
 {
     http_response_code($codigo);
-    echo '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-        . '<meta name="robots" content="noindex"><title>Instalación · ' . e($titulo) . '</title>'
-        . '<link rel="stylesheet" href="' . e(asset('css/main.css')) . '"></head><body><main class="contenedor">'
-        . '<h1>' . e($titulo) . '</h1>' . $cuerpo . '</main></body></html>';
+    $sello = $codigo === 200
+        ? '<div class="inst-sello">' . icono('ok', '', 36) . '</div>'
+        : '<div class="inst-sello inst-sello--alerta">' . icono('alerta', '', 36) . '</div>';
+    ?>
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1B3B6F">
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="<?= e(asset('img/logo.svg')) ?>">
+    <title>Instalación · <?= e($titulo) ?></title>
+    <link rel="stylesheet" href="<?= e(asset('css/main.css')) ?>">
+    <link rel="stylesheet" href="<?= e(asset('css/instalador.css')) ?>">
+    <script src="<?= e(asset('js/app.js')) ?>" defer></script>
+</head>
+<body>
+<header class="cabecera">
+    <div class="cabecera-tope">
+        <div class="fila">
+            <div class="marca">
+                <img class="marca-logo" src="<?= e(asset('img/logo.svg')) ?>" alt="" width="48" height="48">
+                <span class="marca-texto">
+                    <strong>Urb. José Antonio Anzoátegui</strong>
+                    <small>Barcelona, Estado Anzoátegui</small>
+                </span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="contenedor inst<?= $formulario ? ' inst--formulario' : '' ?>">
+    <?php if ($formulario): ?>
+        <?= $cuerpo ?>
+    <?php else: ?>
+        <section class="tarjeta-centrada inst-mensaje">
+            <?= $sello ?>
+            <h1><?= e($titulo) ?></h1>
+            <?= $cuerpo ?>
+        </section>
+    <?php endif; ?>
+</main>
+
+<footer class="pie">
+    <div class="pie-base"><div class="fila">Memoria y datos de la comunidad, a salvo y al alcance de todos.</div></div>
+</footer>
+</body>
+</html>
+<?php
     exit;
 }
 
@@ -48,18 +99,21 @@ if ($hayAdmin) {
 // ---- 2. Formulario -------------------------------------------------------------------------
 $claveInstalacion = (string)config('app.clave_instalacion', '');
 $campos = [
-    'nombre' => ['etiqueta' => 'Nombre y apellido', 'tipo' => 'text', 'requerido' => true, 'max' => 100],
-    'cedula' => ['etiqueta' => 'Cédula de identidad', 'tipo' => 'text', 'requerido' => true, 'max' => 15],
-    'correo' => ['etiqueta' => 'Correo electrónico', 'tipo' => 'email', 'requerido' => true, 'max' => 100],
+    'nombre' => ['etiqueta' => 'Nombre y apellido', 'tipo' => 'text', 'formato' => 'nombre', 'palabras' => 2, 'requerido' => true, 'max' => 100,
+                 'autocomplete' => 'name', 'ancho' => true],
+    'cedula' => ['etiqueta' => 'Cédula de identidad', 'tipo' => 'cedula', 'requerido' => true, 'max' => 15,
+                 'ayuda' => 'Elige V o E y escribe solo números.'],
+    'correo' => ['etiqueta' => 'Correo electrónico', 'tipo' => 'email', 'requerido' => true, 'max' => 100, 'autocomplete' => 'email'],
     'clave'  => ['etiqueta' => 'Clave', 'tipo' => 'password', 'requerido' => true, 'max' => 72, 'autocomplete' => 'new-password',
                  'ayuda' => 'Mínimo ' . (int)config('seguridad.clave_min', 8) . ' caracteres.'],
     'clave2' => ['etiqueta' => 'Repite la clave', 'tipo' => 'password', 'requerido' => true, 'max' => 72, 'autocomplete' => 'new-password'],
     'preguntaSeguridad' => ['etiqueta' => 'Pregunta de seguridad', 'tipo' => 'select', 'requerido' => true,
-                            'opciones' => array_combine(AuthService::PREGUNTAS, AuthService::PREGUNTAS)],
-    'respuestaSeguridad' => ['etiqueta' => 'Respuesta de seguridad', 'tipo' => 'text', 'requerido' => true, 'max' => 100],
+                            'opciones' => array_combine(AuthService::PREGUNTAS, AuthService::PREGUNTAS), 'ancho' => true],
+    'respuestaSeguridad' => ['etiqueta' => 'Respuesta de seguridad', 'tipo' => 'text', 'requerido' => true, 'max' => 100, 'ancho' => true,
+                             'ayuda' => 'Te servirá para recuperar tu clave. No distingue mayúsculas ni acentos.'],
 ];
 if ($claveInstalacion !== '') {
-    $campos = ['claveInstalacion' => ['etiqueta' => 'Clave de instalación (definida en config.local.php)', 'tipo' => 'password', 'requerido' => true, 'max' => 100]] + $campos;
+    $campos = ['claveInstalacion' => ['etiqueta' => 'Clave de instalación (definida en config.local.php)', 'tipo' => 'password', 'requerido' => true, 'max' => 100, 'ancho' => true]] + $campos;
 }
 
 $valores = [];
@@ -116,23 +170,57 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     }
 }
 
+$grupos = [
+    'Tus datos'           => ['nombre', 'cedula', 'correo'],
+    'Tu acceso'           => ['clave', 'clave2'],
+    'Si olvidas tu clave' => ['preguntaSeguridad', 'respuestaSeguridad'],
+];
+if ($claveInstalacion !== '') {
+    $grupos = ['Autorización' => ['claveInstalacion']] + $grupos;
+}
+$todos = $campos;
+
 ob_start();
 ?>
-<p>Este asistente prepara la base de datos y crea la <strong>primera cuenta de administrador</strong>.</p>
-<?php if (!$hayTablas): ?><div class="aviso aviso-info">Se crearán las tablas del sistema en la base de datos configurada.</div><?php endif; ?>
-<?php if ($errores): ?><div class="aviso aviso-error" role="alert">Revisa los campos marcados.</div><?php endif; ?>
+<div class="inst-intro">
+    <span class="inst-etiqueta">Primera configuración</span>
+    <h1>Instalación del sistema</h1>
+    <p>Este asistente prepara la base de datos y crea la <strong>primera cuenta de administrador</strong>.</p>
+    <ol class="inst-pasos">
+        <li>Completa tus datos</li>
+        <li>Pulsa «Instalar el sistema»</li>
+        <li>Ingresa con tu cédula o correo</li>
+    </ol>
+</div>
 
 <form method="post" class="formulario">
     <?= Csrf::campo() ?>
-    <?php include ROOT . '/core/views/crud/_campos.php'; ?>
-    <div class="campo campo-casilla">
-        <input id="ejemplo" name="ejemplo" type="checkbox" value="1" <?= (!$valores || !empty($valores['ejemplo'])) ? 'checked' : '' ?>>
-        <label for="ejemplo">Cargar la reseña histórica y los datos iniciales de ejemplo</label>
-    </div>
-    <button class="btn btn-bloque" type="submit">Instalar</button>
+    <?php if (!$hayTablas): ?><div class="aviso aviso-info">Se crearán las tablas del sistema en la base de datos configurada.</div><?php endif; ?>
+    <?php if ($errores): ?><div class="aviso aviso-error" role="alert">Revisa los campos marcados.</div><?php endif; ?>
+
+    <?php foreach ($grupos as $titulo => $claves):
+        $campos = array_intersect_key($todos, array_flip($claves)); ?>
+        <fieldset class="grupo-campos">
+            <legend><?= e($titulo) ?></legend>
+            <div class="campos-2">
+                <?php include ROOT . '/core/views/crud/_campos.php'; ?>
+            </div>
+        </fieldset>
+    <?php endforeach; ?>
+
+    <fieldset class="grupo-campos">
+        <legend>Datos iniciales</legend>
+        <div class="campo campo-casilla inst-opcion">
+            <input id="ejemplo" name="ejemplo" type="checkbox" value="1" <?= (!$valores || !empty($valores['ejemplo'])) ? 'checked' : '' ?>>
+            <label for="ejemplo">Cargar la reseña histórica y los datos iniciales de ejemplo</label>
+        </div>
+    </fieldset>
+
+    <button class="btn btn-secundario btn-bloque" type="submit">Instalar el sistema</button>
+    <p class="inst-nota">Al terminar, este instalador se elimina automáticamente.</p>
 </form>
 <?php
-instalador_pagina('Instalación del sistema', (string)ob_get_clean());
+instalador_pagina('Instalación del sistema', (string)ob_get_clean(), 200, true);
 
 /** Ejecuta un archivo .sql sentencia por sentencia. */
 function instalador_sql(PDO $pdo, string $archivo): void

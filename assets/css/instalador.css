@@ -1,0 +1,47 @@
+/* Estilos propios de install.php (pantalla de un solo uso).
+   Complementan main.css; van aparte para no cargarlos a los visitantes del sitio. */
+
+.contenedor.inst { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 16px; max-width: 1080px; padding-top: 16px; padding-bottom: 32px; }
+
+/* Panel de bienvenida */
+.inst-intro {
+    padding: 22px 20px; color: var(--blanco); border-radius: var(--r-lg); box-shadow: var(--sombra-2);
+    background: url(../img/patron.svg), linear-gradient(135deg, var(--azul) 0%, #2a5398 100%);
+}
+.inst-intro h1 { color: var(--blanco); margin: 10px 0 14px; }
+.inst-intro p { margin: 0; }
+.inst-etiqueta { display: inline-block; padding: 2px 12px; border-radius: 999px; background: rgba(255, 255, 255, .16); font-size: .8rem; font-weight: 600; }
+.inst-pasos { display: none; list-style: none; margin: 24px 0 0; padding: 0; counter-reset: paso; }
+.inst-pasos li { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(255, 255, 255, .2); counter-increment: paso; }
+.inst-pasos li::before {
+    content: counter(paso); display: grid; place-items: center; width: 30px; height: 30px; flex: none;
+    border-radius: 50%; background: var(--blanco); color: var(--azul); font-weight: 800; font-size: .9rem;
+}
+
+/* Formulario por secciones numeradas */
+.inst .formulario { max-width: none; margin: 0; border-radius: var(--r-lg); box-shadow: var(--sombra-2); counter-reset: seccion; }
+.inst .formulario > .aviso { margin: 0 0 20px; }
+.inst .grupo-campos { margin-bottom: 12px; counter-increment: seccion; }
+.inst .grupo-campos legend { margin-bottom: 18px; padding-bottom: 10px; }
+.inst .grupo-campos legend::before {
+    content: counter(seccion); display: inline-block; width: 30px; height: 30px; margin-right: 10px; line-height: 30px;
+    text-align: center; border-radius: 50%; background: var(--azul); color: var(--blanco); font-size: .9rem;
+}
+.inst-opcion { margin: 0 0 14px; padding: 8px 16px; background: var(--verde-50); border: 1px solid #cfe6d9; border-radius: var(--r); align-items: center; }
+.inst-opcion input { margin-top: 0; }
+.inst .inst-opcion label { display: flex; align-items: center; min-height: var(--alto-tactil); cursor: pointer; }
+.inst-nota { margin: 12px 0 0; text-align: center; color: var(--gris); font-size: .88rem; }
+
+/* Pantallas de resultado (instalado, ya instalado, sin conexión) */
+.inst-mensaje { width: 100%; text-align: center; }
+.inst-mensaje h1::after { margin-left: auto; margin-right: auto; }
+.inst-mensaje .aviso { text-align: left; }
+.inst-sello { display: grid; place-items: center; width: 72px; height: 72px; margin: 22px auto 0; border-radius: 50%; background: var(--verde-50); color: var(--verde); }
+.inst-sello--alerta { background: var(--coral-50); color: var(--coral-texto); }
+
+@media (min-width: 900px) {
+    .contenedor.inst { padding-top: 32px; }
+    .contenedor.inst--formulario { grid-template-columns: 340px minmax(0, 1fr); align-items: start; gap: 28px; }
+    .inst-intro { position: sticky; top: 100px; padding: 32px 28px; }
+    .inst-pasos { display: block; }
+}
