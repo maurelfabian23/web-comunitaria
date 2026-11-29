@@ -22,6 +22,25 @@ pensado para **hosting compartido** y para celulares de gama baja con datos móv
 
 Alternativa sin instalador: importe `database/schema.sql` (y opcionalmente `database/seed.sql`) desde phpMyAdmin.
 
+## Ejecutar en un Codespace nuevo (para revisión o demostración)
+Necesita una cuenta de GitHub con acceso a este repositorio e internet.
+
+1. Acepte la invitación al repositorio (llega por correo).
+2. En GitHub, botón **Code → Codespaces → Create codespace on main**.
+3. Espere a que termine la preparación (unos minutos). Instala todo y carga datos de ejemplo ficticios.
+   Está lista cuando la terminal muestra `Listo. Ejecute ./iniciar.sh`.
+4. En la terminal escriba `./iniciar.sh` y abra el puerto **8000** (pestaña *Ports* → icono del globo).
+5. **Solo la primera vez:** agregue `/install.php` al final de la dirección y cree su cuenta de administrador.
+
+Para los días siguientes (incluido el de la revisión): abra **el mismo** Codespace desde
+[github.com/codespaces](https://github.com/codespaces) y ejecute `./iniciar.sh`. No cree uno nuevo ni lo borre,
+porque los datos registrados viven dentro de él. GitHub elimina los Codespaces que pasan mucho tiempo sin usarse
+(30 días por defecto).
+
+- Cuentas de prueba: `vocero@ejemplo.test` y `consultor@ejemplo.test`, clave `Ejemplo-2026`.
+- Deje el puerto 8000 en **Private** (es lo predeterminado).
+- El instalador se borra solo al usarlo; no suba ese cambio al repositorio.
+
 ## Iniciar el sistema (desarrollo / Codespaces)
 
 Una vez instalado, para iniciar el sistema solo se ejecuta:

@@ -1,0 +1,9 @@
+{
+    "name": "Sistema comunitario",
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+    "postCreateCommand": "bash .devcontainer/instalar.sh",
+    "forwardPorts": [8000],
+    "portsAttributes": {
+        "8000": { "label": "Sistema comunitario", "onAutoForward": "openBrowser" }
+    }
+}
