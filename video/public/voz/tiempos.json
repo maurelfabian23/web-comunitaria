@@ -1,0 +1,2802 @@
+{
+ "intro-1": {
+  "huella": "34b9c386ad5f9d4a6901eaae58aa0e9c546c29a7",
+  "duracion": 8.568,
+  "palabras": [
+   {
+    "t": 0.104,
+    "d": 0.514,
+    "texto": "Hola"
+   },
+   {
+    "t": 1.583,
+    "d": 0.153,
+    "texto": "En"
+   },
+   {
+    "t": 1.75,
+    "d": 0.222,
+    "texto": "este"
+   },
+   {
+    "t": 1.986,
+    "d": 0.569,
+    "texto": "tutorial"
+   },
+   {
+    "t": 2.569,
+    "d": 0.236,
+    "texto": "vas"
+   },
+   {
+    "t": 2.819,
+    "d": 0.042,
+    "texto": "a"
+   },
+   {
+    "t": 2.875,
+    "d": 0.472,
+    "texto": "conocer"
+   },
+   {
+    "t": 3.361,
+    "d": 0.125,
+    "texto": "el"
+   },
+   {
+    "t": 3.5,
+    "d": 0.389,
+    "texto": "sitio"
+   },
+   {
+    "t": 3.903,
+    "d": 0.222,
+    "texto": "web"
+   },
+   {
+    "t": 4.139,
+    "d": 0.708,
+    "texto": "comunitario"
+   },
+   {
+    "t": 4.861,
+    "d": 0.097,
+    "texto": "de"
+   },
+   {
+    "t": 4.972,
+    "d": 0.111,
+    "texto": "la"
+   },
+   {
+    "t": 5.097,
+    "d": 0.847,
+    "texto": "Urbanización"
+   },
+   {
+    "t": 5.958,
+    "d": 0.361,
+    "texto": "José"
+   },
+   {
+    "t": 6.333,
+    "d": 0.486,
+    "texto": "Antonio"
+   },
+   {
+    "t": 6.833,
+    "d": 0.75,
+    "texto": "Anzoátegui"
+   }
+  ]
+ },
+ "intro-2": {
+  "huella": "931200575195cbf7436ddfcf6e9662db796a1871",
+  "duracion": 7.392,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.375,
+    "texto": "Sirve"
+   },
+   {
+    "t": 0.494,
+    "d": 0.181,
+    "texto": "para"
+   },
+   {
+    "t": 0.689,
+    "d": 0.431,
+    "texto": "guardar"
+   },
+   {
+    "t": 1.133,
+    "d": 0.069,
+    "texto": "y"
+   },
+   {
+    "t": 1.217,
+    "d": 0.611,
+    "texto": "consultar"
+   },
+   {
+    "t": 1.842,
+    "d": 0.097,
+    "texto": "la"
+   },
+   {
+    "t": 1.953,
+    "d": 0.472,
+    "texto": "historia"
+   },
+   {
+    "t": 2.8,
+    "d": 0.194,
+    "texto": "los"
+   },
+   {
+    "t": 3.008,
+    "d": 0.486,
+    "texto": "datos"
+   },
+   {
+    "t": 3.842,
+    "d": 0.153,
+    "texto": "las"
+   },
+   {
+    "t": 4.008,
+    "d": 0.653,
+    "texto": "noticias"
+   },
+   {
+    "t": 4.675,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 4.744,
+    "d": 0.181,
+    "texto": "los"
+   },
+   {
+    "t": 4.939,
+    "d": 0.597,
+    "texto": "documentos"
+   },
+   {
+    "t": 5.55,
+    "d": 0.069,
+    "texto": "de"
+   },
+   {
+    "t": 5.633,
+    "d": 0.111,
+    "texto": "la"
+   },
+   {
+    "t": 5.758,
+    "d": 0.653,
+    "texto": "comunidad"
+   }
+  ]
+ },
+ "perfiles-1": {
+  "huella": "5733e90a0252f97f8c497a68578627bd10bec197",
+  "duracion": 6.192,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.5,
+    "texto": "Veremos"
+   },
+   {
+    "t": 0.619,
+    "d": 0.125,
+    "texto": "qué"
+   },
+   {
+    "t": 0.758,
+    "d": 0.264,
+    "texto": "puede"
+   },
+   {
+    "t": 1.036,
+    "d": 0.347,
+    "texto": "hacer"
+   },
+   {
+    "t": 1.397,
+    "d": 0.306,
+    "texto": "cada"
+   },
+   {
+    "t": 1.717,
+    "d": 0.347,
+    "texto": "tipo"
+   },
+   {
+    "t": 2.078,
+    "d": 0.097,
+    "texto": "de"
+   },
+   {
+    "t": 2.189,
+    "d": 0.583,
+    "texto": "usuario"
+   },
+   {
+    "t": 3.75,
+    "d": 0.264,
+    "texto": "Hay"
+   },
+   {
+    "t": 4.028,
+    "d": 0.375,
+    "texto": "cuatro"
+   },
+   {
+    "t": 4.417,
+    "d": 0.792,
+    "texto": "perfiles"
+   }
+  ]
+ },
+ "perfiles-2": {
+  "huella": "253048fa96d9dbce8be7614e368e9161d40c0603",
+  "duracion": 4.848,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.167,
+    "texto": "El"
+   },
+   {
+    "t": 0.286,
+    "d": 0.625,
+    "texto": "visitante"
+   },
+   {
+    "t": 0.925,
+    "d": 0.264,
+    "texto": "entra"
+   },
+   {
+    "t": 1.203,
+    "d": 0.222,
+    "texto": "sin"
+   },
+   {
+    "t": 1.439,
+    "d": 0.319,
+    "texto": "cuenta"
+   },
+   {
+    "t": 1.772,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 1.842,
+    "d": 0.597,
+    "texto": "consulta"
+   },
+   {
+    "t": 2.453,
+    "d": 0.097,
+    "texto": "la"
+   },
+   {
+    "t": 2.564,
+    "d": 0.708,
+    "texto": "información"
+   },
+   {
+    "t": 3.286,
+    "d": 0.583,
+    "texto": "pública"
+   }
+  ]
+ },
+ "perfiles-3": {
+  "huella": "3c65485b18f494d4ef6206e8c66ba29743e375b5",
+  "duracion": 5.76,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.139,
+    "texto": "El"
+   },
+   {
+    "t": 0.258,
+    "d": 0.556,
+    "texto": "consultor"
+   },
+   {
+    "t": 0.828,
+    "d": 0.125,
+    "texto": "es"
+   },
+   {
+    "t": 0.967,
+    "d": 0.097,
+    "texto": "un"
+   },
+   {
+    "t": 1.078,
+    "d": 0.389,
+    "texto": "vecino"
+   },
+   {
+    "t": 1.481,
+    "d": 0.778,
+    "texto": "registrado"
+   },
+   {
+    "t": 2.272,
+    "d": 0.125,
+    "texto": "y"
+   },
+   {
+    "t": 2.411,
+    "d": 0.167,
+    "texto": "ve"
+   },
+   {
+    "t": 2.592,
+    "d": 0.486,
+    "texto": "además"
+   },
+   {
+    "t": 3.092,
+    "d": 0.181,
+    "texto": "los"
+   },
+   {
+    "t": 3.286,
+    "d": 0.611,
+    "texto": "documentos"
+   },
+   {
+    "t": 3.911,
+    "d": 0.861,
+    "texto": "reservados"
+   }
+  ]
+ },
+ "perfiles-4": {
+  "huella": "c8d4fc8a7a44269b55cc9cd94da59abd0f343f9e",
+  "duracion": 4.272,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.153,
+    "texto": "El"
+   },
+   {
+    "t": 0.272,
+    "d": 0.403,
+    "texto": "vocero"
+   },
+   {
+    "t": 0.689,
+    "d": 0.514,
+    "texto": "comunal"
+   },
+   {
+    "t": 1.217,
+    "d": 0.417,
+    "texto": "carga"
+   },
+   {
+    "t": 1.647,
+    "d": 0.097,
+    "texto": "y"
+   },
+   {
+    "t": 1.758,
+    "d": 0.639,
+    "texto": "actualiza"
+   },
+   {
+    "t": 2.411,
+    "d": 0.097,
+    "texto": "la"
+   },
+   {
+    "t": 2.522,
+    "d": 0.778,
+    "texto": "información"
+   }
+  ]
+ },
+ "perfiles-5": {
+  "huella": "0348187f12c4261fe645a6dabc813bf8394395d7",
+  "duracion": 5.832,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.139,
+    "texto": "Y"
+   },
+   {
+    "t": 0.258,
+    "d": 0.097,
+    "texto": "el"
+   },
+   {
+    "t": 0.369,
+    "d": 0.819,
+    "texto": "administrador"
+   },
+   {
+    "t": 1.481,
+    "d": 0.556,
+    "texto": "además"
+   },
+   {
+    "t": 2.356,
+    "d": 0.486,
+    "texto": "gestiona"
+   },
+   {
+    "t": 2.856,
+    "d": 0.208,
+    "texto": "los"
+   },
+   {
+    "t": 3.078,
+    "d": 0.667,
+    "texto": "usuarios"
+   },
+   {
+    "t": 3.758,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 3.828,
+    "d": 0.181,
+    "texto": "los"
+   },
+   {
+    "t": 4.022,
+    "d": 0.819,
+    "texto": "respaldos"
+   }
+  ]
+ },
+ "recorrido-1": {
+  "huella": "f7bf2aac9916b8c60751ed687d951ef71d0bae15",
+  "duracion": 7.536,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.111,
+    "texto": "En"
+   },
+   {
+    "t": 0.231,
+    "d": 0.097,
+    "texto": "la"
+   },
+   {
+    "t": 0.342,
+    "d": 0.403,
+    "texto": "página"
+   },
+   {
+    "t": 0.758,
+    "d": 0.111,
+    "texto": "de"
+   },
+   {
+    "t": 0.883,
+    "d": 0.472,
+    "texto": "inicio"
+   },
+   {
+    "t": 1.369,
+    "d": 0.306,
+    "texto": "verás"
+   },
+   {
+    "t": 1.689,
+    "d": 0.111,
+    "texto": "el"
+   },
+   {
+    "t": 1.814,
+    "d": 0.514,
+    "texto": "buscador"
+   },
+   {
+    "t": 2.717,
+    "d": 0.111,
+    "texto": "el"
+   },
+   {
+    "t": 2.842,
+    "d": 0.292,
+    "texto": "número"
+   },
+   {
+    "t": 3.147,
+    "d": 0.111,
+    "texto": "de"
+   },
+   {
+    "t": 3.272,
+    "d": 0.611,
+    "texto": "familias"
+   },
+   {
+    "t": 3.897,
+    "d": 0.042,
+    "texto": "y"
+   },
+   {
+    "t": 3.953,
+    "d": 0.722,
+    "texto": "habitantes"
+   },
+   {
+    "t": 4.925,
+    "d": 0.083,
+    "texto": "y"
+   },
+   {
+    "t": 5.022,
+    "d": 0.264,
+    "texto": "las"
+   },
+   {
+    "t": 5.3,
+    "d": 0.458,
+    "texto": "últimas"
+   },
+   {
+    "t": 5.772,
+    "d": 0.778,
+    "texto": "noticias"
+   }
+  ]
+ },
+ "recorrido-2": {
+  "huella": "ae84496efaa6993533337a9b65d196b6361247f3",
+  "duracion": 7.32,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.139,
+    "texto": "En"
+   },
+   {
+    "t": 0.258,
+    "d": 0.125,
+    "texto": "el"
+   },
+   {
+    "t": 0.397,
+    "d": 0.222,
+    "texto": "menú"
+   },
+   {
+    "t": 0.633,
+    "d": 0.611,
+    "texto": "Comunidad"
+   },
+   {
+    "t": 1.258,
+    "d": 0.319,
+    "texto": "están"
+   },
+   {
+    "t": 1.592,
+    "d": 0.083,
+    "texto": "la"
+   },
+   {
+    "t": 1.689,
+    "d": 0.514,
+    "texto": "historia"
+   },
+   {
+    "t": 2.578,
+    "d": 0.083,
+    "texto": "la"
+   },
+   {
+    "t": 2.675,
+    "d": 0.806,
+    "texto": "infraestructura"
+   },
+   {
+    "t": 3.828,
+    "d": 0.167,
+    "texto": "las"
+   },
+   {
+    "t": 4.008,
+    "d": 1.014,
+    "texto": "organizaciones"
+   },
+   {
+    "t": 5.036,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 5.106,
+    "d": 0.194,
+    "texto": "los"
+   },
+   {
+    "t": 5.314,
+    "d": 1.014,
+    "texto": "emprendimientos"
+   }
+  ]
+ },
+ "recorrido-3": {
+  "huella": "b8a77f09ee30c94fd9f044f17295a8cc44f69892",
+  "duracion": 6.264,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.139,
+    "texto": "En"
+   },
+   {
+    "t": 0.258,
+    "d": 0.722,
+    "texto": "Estadísticas"
+   },
+   {
+    "t": 0.994,
+    "d": 0.083,
+    "texto": "se"
+   },
+   {
+    "t": 1.092,
+    "d": 0.458,
+    "texto": "muestran"
+   },
+   {
+    "t": 1.564,
+    "d": 0.139,
+    "texto": "las"
+   },
+   {
+    "t": 1.717,
+    "d": 0.375,
+    "texto": "cifras"
+   },
+   {
+    "t": 2.106,
+    "d": 0.139,
+    "texto": "del"
+   },
+   {
+    "t": 2.258,
+    "d": 0.458,
+    "texto": "censo"
+   },
+   {
+    "t": 3.05,
+    "d": 0.25,
+    "texto": "sin"
+   },
+   {
+    "t": 3.314,
+    "d": 0.431,
+    "texto": "nombres"
+   },
+   {
+    "t": 3.758,
+    "d": 0.167,
+    "texto": "ni"
+   },
+   {
+    "t": 3.939,
+    "d": 0.403,
+    "texto": "datos"
+   },
+   {
+    "t": 4.356,
+    "d": 0.917,
+    "texto": "personales"
+   }
+  ]
+ },
+ "recorrido-4": {
+  "huella": "8f3ac4a02ac344f54229fd85ecf7960fef7efd15",
+  "duracion": 4.536,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.111,
+    "texto": "En"
+   },
+   {
+    "t": 0.231,
+    "d": 0.528,
+    "texto": "Noticias"
+   },
+   {
+    "t": 0.772,
+    "d": 0.667,
+    "texto": "encontrarás"
+   },
+   {
+    "t": 1.453,
+    "d": 0.167,
+    "texto": "las"
+   },
+   {
+    "t": 1.633,
+    "d": 0.667,
+    "texto": "novedades"
+   },
+   {
+    "t": 2.314,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 2.383,
+    "d": 0.181,
+    "texto": "los"
+   },
+   {
+    "t": 2.578,
+    "d": 0.972,
+    "texto": "comunicados"
+   }
+  ]
+ },
+ "recorrido-5": {
+  "huella": "998428119f62372fcf6e08cd253d378f8e9ff6a5",
+  "duracion": 7.272,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.111,
+    "texto": "Y"
+   },
+   {
+    "t": 0.231,
+    "d": 0.167,
+    "texto": "con"
+   },
+   {
+    "t": 0.411,
+    "d": 0.403,
+    "texto": "Buscar"
+   },
+   {
+    "t": 0.828,
+    "d": 0.306,
+    "texto": "puedes"
+   },
+   {
+    "t": 1.147,
+    "d": 0.486,
+    "texto": "encontrar"
+   },
+   {
+    "t": 1.647,
+    "d": 0.097,
+    "texto": "un"
+   },
+   {
+    "t": 1.758,
+    "d": 0.542,
+    "texto": "negocio"
+   },
+   {
+    "t": 2.619,
+    "d": 0.111,
+    "texto": "un"
+   },
+   {
+    "t": 2.744,
+    "d": 0.722,
+    "texto": "documento"
+   },
+   {
+    "t": 3.481,
+    "d": 0.069,
+    "texto": "o"
+   },
+   {
+    "t": 3.564,
+    "d": 0.181,
+    "texto": "un"
+   },
+   {
+    "t": 3.758,
+    "d": 0.292,
+    "texto": "lugar"
+   },
+   {
+    "t": 4.064,
+    "d": 0.708,
+    "texto": "escribiendo"
+   },
+   {
+    "t": 4.786,
+    "d": 0.167,
+    "texto": "al"
+   },
+   {
+    "t": 4.967,
+    "d": 0.417,
+    "texto": "menos"
+   },
+   {
+    "t": 5.397,
+    "d": 0.25,
+    "texto": "dos"
+   },
+   {
+    "t": 5.661,
+    "d": 0.625,
+    "texto": "letras"
+   }
+  ]
+ },
+ "cuenta-1": {
+  "huella": "fbf82440775f4840728c25547a2d2d8c086b6a2f",
+  "duracion": 3.816,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.194,
+    "texto": "Para"
+   },
+   {
+    "t": 0.314,
+    "d": 0.389,
+    "texto": "crear"
+   },
+   {
+    "t": 0.717,
+    "d": 0.125,
+    "texto": "tu"
+   },
+   {
+    "t": 0.856,
+    "d": 0.431,
+    "texto": "cuenta"
+   },
+   {
+    "t": 1.564,
+    "d": 0.403,
+    "texto": "pulsa"
+   },
+   {
+    "t": 1.981,
+    "d": 0.847,
+    "texto": "Registrarme"
+   }
+  ]
+ },
+ "cuenta-2": {
+  "huella": "c80ba86a243f52be5cea85ac0495be3437c40fe0",
+  "duracion": 8.232,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.5,
+    "texto": "Escribe"
+   },
+   {
+    "t": 0.619,
+    "d": 0.125,
+    "texto": "tu"
+   },
+   {
+    "t": 0.758,
+    "d": 0.375,
+    "texto": "nombre"
+   },
+   {
+    "t": 1.467,
+    "d": 0.486,
+    "texto": "cédula"
+   },
+   {
+    "t": 1.967,
+    "d": 0.069,
+    "texto": "y"
+   },
+   {
+    "t": 2.05,
+    "d": 0.5,
+    "texto": "correo"
+   },
+   {
+    "t": 2.925,
+    "d": 0.417,
+    "texto": "elige"
+   },
+   {
+    "t": 3.356,
+    "d": 0.181,
+    "texto": "una"
+   },
+   {
+    "t": 3.55,
+    "d": 0.375,
+    "texto": "clave"
+   },
+   {
+    "t": 3.939,
+    "d": 0.111,
+    "texto": "de"
+   },
+   {
+    "t": 4.064,
+    "d": 0.153,
+    "texto": "al"
+   },
+   {
+    "t": 4.231,
+    "d": 0.361,
+    "texto": "menos"
+   },
+   {
+    "t": 4.606,
+    "d": 0.222,
+    "texto": "ocho"
+   },
+   {
+    "t": 4.842,
+    "d": 0.736,
+    "texto": "caracteres"
+   },
+   {
+    "t": 5.592,
+    "d": 0.083,
+    "texto": "y"
+   },
+   {
+    "t": 5.689,
+    "d": 0.208,
+    "texto": "una"
+   },
+   {
+    "t": 5.911,
+    "d": 0.5,
+    "texto": "pregunta"
+   },
+   {
+    "t": 6.425,
+    "d": 0.125,
+    "texto": "de"
+   },
+   {
+    "t": 6.564,
+    "d": 0.694,
+    "texto": "seguridad"
+   }
+  ]
+ },
+ "cuenta-3": {
+  "huella": "a82c40a504f5bfa83ad96cb673a2a4fe48fc1b8e",
+  "duracion": 4.056,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.458,
+    "texto": "Después"
+   },
+   {
+    "t": 0.578,
+    "d": 0.306,
+    "texto": "puedes"
+   },
+   {
+    "t": 0.897,
+    "d": 0.486,
+    "texto": "ingresar"
+   },
+   {
+    "t": 1.397,
+    "d": 0.194,
+    "texto": "con"
+   },
+   {
+    "t": 1.606,
+    "d": 0.097,
+    "texto": "tu"
+   },
+   {
+    "t": 1.717,
+    "d": 0.569,
+    "texto": "cédula"
+   },
+   {
+    "t": 2.3,
+    "d": 0.069,
+    "texto": "o"
+   },
+   {
+    "t": 2.383,
+    "d": 0.153,
+    "texto": "tu"
+   },
+   {
+    "t": 2.55,
+    "d": 0.514,
+    "texto": "correo"
+   }
+  ]
+ },
+ "cuenta-4": {
+  "huella": "95b9fd8fc0c3ad333710751ca4d0f2bf0b333851",
+  "duracion": 4.008,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.167,
+    "texto": "Si"
+   },
+   {
+    "t": 0.286,
+    "d": 0.431,
+    "texto": "olvidas"
+   },
+   {
+    "t": 0.731,
+    "d": 0.125,
+    "texto": "la"
+   },
+   {
+    "t": 0.869,
+    "d": 0.444,
+    "texto": "clave"
+   },
+   {
+    "t": 1.592,
+    "d": 0.389,
+    "texto": "pulsa"
+   },
+   {
+    "t": 1.994,
+    "d": 0.417,
+    "texto": "Olvidé"
+   },
+   {
+    "t": 2.425,
+    "d": 0.153,
+    "texto": "mi"
+   },
+   {
+    "t": 2.592,
+    "d": 0.444,
+    "texto": "clave"
+   }
+  ]
+ },
+ "cuenta-5": {
+  "huella": "ff61dd10296479a134d5a1f2cce6d28e08c623a2",
+  "duracion": 5.112,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.347,
+    "texto": "Luego"
+   },
+   {
+    "t": 0.467,
+    "d": 0.542,
+    "texto": "responde"
+   },
+   {
+    "t": 1.022,
+    "d": 0.111,
+    "texto": "tu"
+   },
+   {
+    "t": 1.147,
+    "d": 0.472,
+    "texto": "pregunta"
+   },
+   {
+    "t": 1.633,
+    "d": 0.125,
+    "texto": "de"
+   },
+   {
+    "t": 1.772,
+    "d": 0.667,
+    "texto": "seguridad"
+   },
+   {
+    "t": 2.453,
+    "d": 0.083,
+    "texto": "y"
+   },
+   {
+    "t": 2.55,
+    "d": 0.458,
+    "texto": "elige"
+   },
+   {
+    "t": 3.022,
+    "d": 0.278,
+    "texto": "una"
+   },
+   {
+    "t": 3.314,
+    "d": 0.389,
+    "texto": "clave"
+   },
+   {
+    "t": 3.717,
+    "d": 0.431,
+    "texto": "nueva"
+   }
+  ]
+ },
+ "cuenta-6": {
+  "huella": "520214bbcde63ed15cb5bef0d8859433e4568d5d",
+  "duracion": 3.6,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.278,
+    "texto": "Toda"
+   },
+   {
+    "t": 0.397,
+    "d": 0.361,
+    "texto": "cuenta"
+   },
+   {
+    "t": 0.772,
+    "d": 0.278,
+    "texto": "nueva"
+   },
+   {
+    "t": 1.064,
+    "d": 0.458,
+    "texto": "empieza"
+   },
+   {
+    "t": 1.536,
+    "d": 0.278,
+    "texto": "como"
+   },
+   {
+    "t": 1.828,
+    "d": 0.778,
+    "texto": "consultor"
+   }
+  ]
+ },
+ "publicar-1": {
+  "huella": "9d5d5d33ba78d55fab45f9374a9de4cfa3e96689",
+  "duracion": 4.824,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.25,
+    "texto": "Si"
+   },
+   {
+    "t": 0.369,
+    "d": 0.25,
+    "texto": "eres"
+   },
+   {
+    "t": 0.633,
+    "d": 0.486,
+    "texto": "vocero"
+   },
+   {
+    "t": 1.453,
+    "d": 0.361,
+    "texto": "verás"
+   },
+   {
+    "t": 1.828,
+    "d": 0.542,
+    "texto": "botones"
+   },
+   {
+    "t": 2.383,
+    "d": 0.25,
+    "texto": "para"
+   },
+   {
+    "t": 2.647,
+    "d": 0.472,
+    "texto": "agregar"
+   },
+   {
+    "t": 3.133,
+    "d": 0.722,
+    "texto": "contenido"
+   }
+  ]
+ },
+ "publicar-2": {
+  "huella": "e8964a1dbe4e699a8e230dde51492c8bf91a65e5",
+  "duracion": 9.336,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.153,
+    "texto": "Por"
+   },
+   {
+    "t": 0.272,
+    "d": 0.472,
+    "texto": "ejemplo"
+   },
+   {
+    "t": 1.106,
+    "d": 0.111,
+    "texto": "en"
+   },
+   {
+    "t": 1.231,
+    "d": 0.556,
+    "texto": "Noticias"
+   },
+   {
+    "t": 1.8,
+    "d": 0.347,
+    "texto": "pulsa"
+   },
+   {
+    "t": 2.161,
+    "d": 0.264,
+    "texto": "Nueva"
+   },
+   {
+    "t": 2.439,
+    "d": 0.611,
+    "texto": "noticia"
+   },
+   {
+    "t": 3.064,
+    "d": 0.056,
+    "texto": "o"
+   },
+   {
+    "t": 3.133,
+    "d": 0.708,
+    "texto": "comunicado"
+   },
+   {
+    "t": 4.161,
+    "d": 0.458,
+    "texto": "completa"
+   },
+   {
+    "t": 4.633,
+    "d": 0.139,
+    "texto": "el"
+   },
+   {
+    "t": 4.786,
+    "d": 0.458,
+    "texto": "título"
+   },
+   {
+    "t": 5.55,
+    "d": 0.236,
+    "texto": "el"
+   },
+   {
+    "t": 5.8,
+    "d": 0.347,
+    "texto": "tipo"
+   },
+   {
+    "t": 6.161,
+    "d": 0.125,
+    "texto": "y"
+   },
+   {
+    "t": 6.3,
+    "d": 0.167,
+    "texto": "el"
+   },
+   {
+    "t": 6.481,
+    "d": 0.486,
+    "texto": "texto"
+   },
+   {
+    "t": 7.231,
+    "d": 0.097,
+    "texto": "y"
+   },
+   {
+    "t": 7.342,
+    "d": 0.444,
+    "texto": "pulsa"
+   },
+   {
+    "t": 7.8,
+    "d": 0.569,
+    "texto": "Guardar"
+   }
+  ]
+ },
+ "publicar-3": {
+  "huella": "2fd8ef048ff0b5135ae16c67cb79bd17cebfe89f",
+  "duracion": 4.224,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.167,
+    "texto": "Al"
+   },
+   {
+    "t": 0.286,
+    "d": 0.278,
+    "texto": "abrir"
+   },
+   {
+    "t": 0.578,
+    "d": 0.097,
+    "texto": "un"
+   },
+   {
+    "t": 0.689,
+    "d": 0.514,
+    "texto": "registro"
+   },
+   {
+    "t": 1.217,
+    "d": 0.361,
+    "texto": "puedes"
+   },
+   {
+    "t": 1.592,
+    "d": 0.736,
+    "texto": "editarlo"
+   },
+   {
+    "t": 2.342,
+    "d": 0.153,
+    "texto": "o"
+   },
+   {
+    "t": 2.508,
+    "d": 0.736,
+    "texto": "eliminarlo"
+   }
+  ]
+ },
+ "publicar-4": {
+  "huella": "b8b677b050b3d2447d5cfdc7491618298f9d1cfe",
+  "duracion": 4.176,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.333,
+    "texto": "Antes"
+   },
+   {
+    "t": 0.453,
+    "d": 0.056,
+    "texto": "de"
+   },
+   {
+    "t": 0.522,
+    "d": 0.389,
+    "texto": "borrar"
+   },
+   {
+    "t": 1.272,
+    "d": 0.125,
+    "texto": "el"
+   },
+   {
+    "t": 1.411,
+    "d": 0.569,
+    "texto": "sistema"
+   },
+   {
+    "t": 1.994,
+    "d": 0.347,
+    "texto": "pide"
+   },
+   {
+    "t": 2.356,
+    "d": 0.861,
+    "texto": "confirmación"
+   }
+  ]
+ },
+ "publicar-5": {
+  "huella": "a274bb7cbaec04e5b238597d61b5c70aa2f0b15a",
+  "duracion": 5.688,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.125,
+    "texto": "La"
+   },
+   {
+    "t": 0.244,
+    "d": 0.75,
+    "texto": "infraestructura"
+   },
+   {
+    "t": 1.369,
+    "d": 0.153,
+    "texto": "las"
+   },
+   {
+    "t": 1.536,
+    "d": 0.986,
+    "texto": "organizaciones"
+   },
+   {
+    "t": 2.536,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 2.606,
+    "d": 0.194,
+    "texto": "los"
+   },
+   {
+    "t": 2.814,
+    "d": 0.833,
+    "texto": "emprendimientos"
+   },
+   {
+    "t": 3.661,
+    "d": 0.625,
+    "texto": "funcionan"
+   },
+   {
+    "t": 4.3,
+    "d": 0.417,
+    "texto": "igual"
+   }
+  ]
+ },
+ "publicar-6": {
+  "huella": "5889efa65c5b0c6a34d68194363ad8b616414aac",
+  "duracion": 3.576,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.167,
+    "texto": "La"
+   },
+   {
+    "t": 0.286,
+    "d": 0.486,
+    "texto": "historia"
+   },
+   {
+    "t": 0.786,
+    "d": 0.208,
+    "texto": "se"
+   },
+   {
+    "t": 1.008,
+    "d": 0.375,
+    "texto": "edita"
+   },
+   {
+    "t": 1.397,
+    "d": 0.472,
+    "texto": "sección"
+   },
+   {
+    "t": 1.883,
+    "d": 0.167,
+    "texto": "por"
+   },
+   {
+    "t": 2.064,
+    "d": 0.528,
+    "texto": "sección"
+   }
+  ]
+ },
+ "publicar-7": {
+  "huella": "383a64424126776010f9af0bb111d4e64d57d271",
+  "duracion": 6.936,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.486,
+    "texto": "Recuerda"
+   },
+   {
+    "t": 0.606,
+    "d": 0.125,
+    "texto": "que"
+   },
+   {
+    "t": 0.744,
+    "d": 0.181,
+    "texto": "los"
+   },
+   {
+    "t": 0.939,
+    "d": 0.569,
+    "texto": "teléfonos"
+   },
+   {
+    "t": 1.522,
+    "d": 0.083,
+    "texto": "de"
+   },
+   {
+    "t": 1.619,
+    "d": 0.556,
+    "texto": "negocios"
+   },
+   {
+    "t": 2.189,
+    "d": 0.028,
+    "texto": "y"
+   },
+   {
+    "t": 2.231,
+    "d": 0.889,
+    "texto": "organizaciones"
+   },
+   {
+    "t": 3.133,
+    "d": 0.222,
+    "texto": "son"
+   },
+   {
+    "t": 3.369,
+    "d": 0.639,
+    "texto": "públicos"
+   },
+   {
+    "t": 4.314,
+    "d": 0.319,
+    "texto": "así"
+   },
+   {
+    "t": 4.647,
+    "d": 0.139,
+    "texto": "que"
+   },
+   {
+    "t": 4.8,
+    "d": 0.292,
+    "texto": "pide"
+   },
+   {
+    "t": 5.106,
+    "d": 0.861,
+    "texto": "autorización"
+   }
+  ]
+ },
+ "censo-1": {
+  "huella": "cf06350bdeae3490192352d7632569f0ac94c9a9",
+  "duracion": 4.584,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.153,
+    "texto": "El"
+   },
+   {
+    "t": 0.272,
+    "d": 0.25,
+    "texto": "menú"
+   },
+   {
+    "t": 0.536,
+    "d": 0.431,
+    "texto": "Censo"
+   },
+   {
+    "t": 0.981,
+    "d": 0.361,
+    "texto": "solo"
+   },
+   {
+    "t": 1.356,
+    "d": 0.125,
+    "texto": "lo"
+   },
+   {
+    "t": 1.494,
+    "d": 0.167,
+    "texto": "ven"
+   },
+   {
+    "t": 1.675,
+    "d": 0.181,
+    "texto": "los"
+   },
+   {
+    "t": 1.869,
+    "d": 0.569,
+    "texto": "voceros"
+   },
+   {
+    "t": 2.453,
+    "d": 0.028,
+    "texto": "y"
+   },
+   {
+    "t": 2.494,
+    "d": 0.097,
+    "texto": "el"
+   },
+   {
+    "t": 2.606,
+    "d": 1.0,
+    "texto": "administrador"
+   }
+  ]
+ },
+ "censo-2": {
+  "huella": "d3aaa702be4a932f2881b152a42420f6af4d2e56",
+  "duracion": 4.296,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.194,
+    "texto": "Para"
+   },
+   {
+    "t": 0.314,
+    "d": 0.583,
+    "texto": "registrar"
+   },
+   {
+    "t": 0.911,
+    "d": 0.167,
+    "texto": "una"
+   },
+   {
+    "t": 1.092,
+    "d": 0.542,
+    "texto": "familia"
+   },
+   {
+    "t": 1.939,
+    "d": 0.375,
+    "texto": "pulsa"
+   },
+   {
+    "t": 2.328,
+    "d": 0.361,
+    "texto": "Nueva"
+   },
+   {
+    "t": 2.703,
+    "d": 0.625,
+    "texto": "familia"
+   }
+  ]
+ },
+ "censo-3": {
+  "huella": "00872b21d507e19d7d29f7256421f2d75cfbe2b6",
+  "duracion": 10.56,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.417,
+    "texto": "Indica"
+   },
+   {
+    "t": 0.536,
+    "d": 0.139,
+    "texto": "su"
+   },
+   {
+    "t": 0.689,
+    "d": 0.333,
+    "texto": "nombre"
+   },
+   {
+    "t": 1.342,
+    "d": 0.208,
+    "texto": "el"
+   },
+   {
+    "t": 1.564,
+    "d": 0.278,
+    "texto": "tipo"
+   },
+   {
+    "t": 1.856,
+    "d": 0.097,
+    "texto": "de"
+   },
+   {
+    "t": 1.967,
+    "d": 0.556,
+    "texto": "vivienda"
+   },
+   {
+    "t": 2.883,
+    "d": 0.181,
+    "texto": "el"
+   },
+   {
+    "t": 3.078,
+    "d": 0.306,
+    "texto": "número"
+   },
+   {
+    "t": 3.397,
+    "d": 0.111,
+    "texto": "de"
+   },
+   {
+    "t": 3.522,
+    "d": 0.639,
+    "texto": "edificio"
+   },
+   {
+    "t": 4.175,
+    "d": 0.069,
+    "texto": "o"
+   },
+   {
+    "t": 4.258,
+    "d": 0.389,
+    "texto": "tetra"
+   },
+   {
+    "t": 5.008,
+    "d": 0.139,
+    "texto": "el"
+   },
+   {
+    "t": 5.161,
+    "d": 0.722,
+    "texto": "apartamento"
+   },
+   {
+    "t": 6.147,
+    "d": 0.069,
+    "texto": "la"
+   },
+   {
+    "t": 6.231,
+    "d": 0.458,
+    "texto": "cantidad"
+   },
+   {
+    "t": 6.703,
+    "d": 0.097,
+    "texto": "de"
+   },
+   {
+    "t": 6.814,
+    "d": 0.5,
+    "texto": "miembros"
+   },
+   {
+    "t": 7.328,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 7.397,
+    "d": 0.111,
+    "texto": "la"
+   },
+   {
+    "t": 7.522,
+    "d": 0.583,
+    "texto": "situación"
+   },
+   {
+    "t": 8.119,
+    "d": 0.125,
+    "texto": "del"
+   },
+   {
+    "t": 8.258,
+    "d": 0.556,
+    "texto": "documento"
+   },
+   {
+    "t": 8.828,
+    "d": 0.125,
+    "texto": "de"
+   },
+   {
+    "t": 8.967,
+    "d": 0.611,
+    "texto": "propiedad"
+   }
+  ]
+ },
+ "censo-4": {
+  "huella": "ca62c755e1c09470a101fdf43ae5da8a2d91dab9",
+  "duracion": 5.112,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.403,
+    "texto": "Después"
+   },
+   {
+    "t": 0.522,
+    "d": 0.056,
+    "texto": "de"
+   },
+   {
+    "t": 0.592,
+    "d": 0.486,
+    "texto": "guardar"
+   },
+   {
+    "t": 1.411,
+    "d": 0.375,
+    "texto": "pulsa"
+   },
+   {
+    "t": 1.8,
+    "d": 0.458,
+    "texto": "Agregar"
+   },
+   {
+    "t": 2.272,
+    "d": 0.514,
+    "texto": "persona"
+   },
+   {
+    "t": 2.8,
+    "d": 0.25,
+    "texto": "por"
+   },
+   {
+    "t": 3.064,
+    "d": 0.264,
+    "texto": "cada"
+   },
+   {
+    "t": 3.342,
+    "d": 0.778,
+    "texto": "integrante"
+   }
+  ]
+ },
+ "censo-5": {
+  "huella": "92b68bacc2db8e80f576decccdfa5d2acfb2a4e8",
+  "duracion": 3.36,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.167,
+    "texto": "El"
+   },
+   {
+    "t": 0.286,
+    "d": 0.486,
+    "texto": "sistema"
+   },
+   {
+    "t": 0.786,
+    "d": 0.111,
+    "texto": "te"
+   },
+   {
+    "t": 0.911,
+    "d": 0.389,
+    "texto": "avisa"
+   },
+   {
+    "t": 1.314,
+    "d": 0.472,
+    "texto": "cuántas"
+   },
+   {
+    "t": 1.8,
+    "d": 0.569,
+    "texto": "faltan"
+   }
+  ]
+ },
+ "censo-6": {
+  "huella": "011315ef9b18b5f0b37267b5b37afd1054dd4334",
+  "duracion": 6.048,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.319,
+    "texto": "Puedes"
+   },
+   {
+    "t": 0.439,
+    "d": 0.417,
+    "texto": "buscar"
+   },
+   {
+    "t": 0.869,
+    "d": 0.042,
+    "texto": "y"
+   },
+   {
+    "t": 0.925,
+    "d": 0.472,
+    "texto": "filtrar"
+   },
+   {
+    "t": 1.411,
+    "d": 0.681,
+    "texto": "familias"
+   },
+   {
+    "t": 2.425,
+    "d": 0.083,
+    "texto": "y"
+   },
+   {
+    "t": 2.522,
+    "d": 0.569,
+    "texto": "exportar"
+   },
+   {
+    "t": 3.106,
+    "d": 0.181,
+    "texto": "los"
+   },
+   {
+    "t": 3.3,
+    "d": 0.375,
+    "texto": "datos"
+   },
+   {
+    "t": 3.689,
+    "d": 0.236,
+    "texto": "para"
+   },
+   {
+    "t": 3.939,
+    "d": 0.542,
+    "texto": "abrirlos"
+   },
+   {
+    "t": 4.494,
+    "d": 0.111,
+    "texto": "en"
+   },
+   {
+    "t": 4.619,
+    "d": 0.444,
+    "texto": "Excel"
+   }
+  ]
+ },
+ "censo-7": {
+  "huella": "f88d92bec186325179cc7df735e197f5db0b5362",
+  "duracion": 5.136,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.333,
+    "texto": "Son"
+   },
+   {
+    "t": 0.453,
+    "d": 0.361,
+    "texto": "datos"
+   },
+   {
+    "t": 0.828,
+    "d": 0.833,
+    "texto": "personales"
+   },
+   {
+    "t": 2.036,
+    "d": 0.431,
+    "texto": "guarda"
+   },
+   {
+    "t": 2.481,
+    "d": 0.333,
+    "texto": "esos"
+   },
+   {
+    "t": 2.828,
+    "d": 0.569,
+    "texto": "archivos"
+   },
+   {
+    "t": 3.411,
+    "d": 0.181,
+    "texto": "con"
+   },
+   {
+    "t": 3.606,
+    "d": 0.556,
+    "texto": "cuidado"
+   }
+  ]
+ },
+ "documentos-1": {
+  "huella": "256586ac6333d14aaed8063f9007d171e9742210",
+  "duracion": 6.672,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.125,
+    "texto": "En"
+   },
+   {
+    "t": 0.244,
+    "d": 0.625,
+    "texto": "Documentos"
+   },
+   {
+    "t": 0.883,
+    "d": 0.292,
+    "texto": "están"
+   },
+   {
+    "t": 1.189,
+    "d": 0.222,
+    "texto": "las"
+   },
+   {
+    "t": 1.425,
+    "d": 0.472,
+    "texto": "actas"
+   },
+   {
+    "t": 2.189,
+    "d": 0.764,
+    "texto": "comunicados"
+   },
+   {
+    "t": 2.967,
+    "d": 0.028,
+    "texto": "e"
+   },
+   {
+    "t": 3.008,
+    "d": 0.667,
+    "texto": "informes"
+   },
+   {
+    "t": 3.967,
+    "d": 0.194,
+    "texto": "para"
+   },
+   {
+    "t": 4.175,
+    "d": 0.472,
+    "texto": "verlos"
+   },
+   {
+    "t": 4.661,
+    "d": 0.056,
+    "texto": "o"
+   },
+   {
+    "t": 4.731,
+    "d": 0.958,
+    "texto": "descargarlos"
+   }
+  ]
+ },
+ "documentos-2": {
+  "huella": "f25d0ce1226608b1e7be6603c530bc888055ed1d",
+  "duracion": 7.128,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.139,
+    "texto": "El"
+   },
+   {
+    "t": 0.258,
+    "d": 0.375,
+    "texto": "vocero"
+   },
+   {
+    "t": 0.647,
+    "d": 0.236,
+    "texto": "puede"
+   },
+   {
+    "t": 0.897,
+    "d": 0.361,
+    "texto": "subir"
+   },
+   {
+    "t": 1.272,
+    "d": 0.514,
+    "texto": "nuevos"
+   },
+   {
+    "t": 1.8,
+    "d": 0.069,
+    "texto": "y"
+   },
+   {
+    "t": 1.883,
+    "d": 0.528,
+    "texto": "decidir"
+   },
+   {
+    "t": 2.425,
+    "d": 0.139,
+    "texto": "si"
+   },
+   {
+    "t": 2.578,
+    "d": 0.222,
+    "texto": "los"
+   },
+   {
+    "t": 2.814,
+    "d": 0.222,
+    "texto": "ve"
+   },
+   {
+    "t": 3.05,
+    "d": 0.278,
+    "texto": "todo"
+   },
+   {
+    "t": 3.342,
+    "d": 0.083,
+    "texto": "el"
+   },
+   {
+    "t": 3.439,
+    "d": 0.444,
+    "texto": "mundo"
+   },
+   {
+    "t": 3.897,
+    "d": 0.125,
+    "texto": "o"
+   },
+   {
+    "t": 4.036,
+    "d": 0.375,
+    "texto": "solo"
+   },
+   {
+    "t": 4.425,
+    "d": 0.208,
+    "texto": "los"
+   },
+   {
+    "t": 4.647,
+    "d": 0.542,
+    "texto": "usuarios"
+   },
+   {
+    "t": 5.203,
+    "d": 0.931,
+    "texto": "registrados"
+   }
+  ]
+ },
+ "documentos-3": {
+  "huella": "44a82e771ba4b88ab7c98b1c8b224a91531be2cd",
+  "duracion": 3.816,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.111,
+    "texto": "En"
+   },
+   {
+    "t": 0.231,
+    "d": 0.056,
+    "texto": "la"
+   },
+   {
+    "t": 0.3,
+    "d": 0.556,
+    "texto": "Galería"
+   },
+   {
+    "t": 0.869,
+    "d": 0.167,
+    "texto": "se"
+   },
+   {
+    "t": 1.05,
+    "d": 0.556,
+    "texto": "publican"
+   },
+   {
+    "t": 1.619,
+    "d": 0.5,
+    "texto": "fotos"
+   },
+   {
+    "t": 2.133,
+    "d": 0.042,
+    "texto": "y"
+   },
+   {
+    "t": 2.189,
+    "d": 0.653,
+    "texto": "videos"
+   }
+  ]
+ },
+ "documentos-4": {
+  "huella": "836e7b6626fae7911a71450181b50fd6aa4b4434",
+  "duracion": 5.016,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.097,
+    "texto": "A"
+   },
+   {
+    "t": 0.217,
+    "d": 0.194,
+    "texto": "las"
+   },
+   {
+    "t": 0.425,
+    "d": 0.361,
+    "texto": "fotos"
+   },
+   {
+    "t": 0.8,
+    "d": 0.097,
+    "texto": "se"
+   },
+   {
+    "t": 0.911,
+    "d": 0.194,
+    "texto": "les"
+   },
+   {
+    "t": 1.119,
+    "d": 0.264,
+    "texto": "quita"
+   },
+   {
+    "t": 1.397,
+    "d": 1.014,
+    "texto": "automáticamente"
+   },
+   {
+    "t": 2.425,
+    "d": 0.111,
+    "texto": "la"
+   },
+   {
+    "t": 2.55,
+    "d": 0.694,
+    "texto": "ubicación"
+   },
+   {
+    "t": 3.258,
+    "d": 0.792,
+    "texto": "GPS"
+   }
+  ]
+ },
+ "documentos-5": {
+  "huella": "e996a75e06829fc1988aeff5f08a694f3e7ab785",
+  "duracion": 4.776,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.181,
+    "texto": "No"
+   },
+   {
+    "t": 0.3,
+    "d": 0.514,
+    "texto": "publiques"
+   },
+   {
+    "t": 0.828,
+    "d": 0.375,
+    "texto": "fotos"
+   },
+   {
+    "t": 1.217,
+    "d": 0.083,
+    "texto": "de"
+   },
+   {
+    "t": 1.314,
+    "d": 0.417,
+    "texto": "menores"
+   },
+   {
+    "t": 1.744,
+    "d": 0.181,
+    "texto": "sin"
+   },
+   {
+    "t": 1.939,
+    "d": 0.486,
+    "texto": "permiso"
+   },
+   {
+    "t": 2.439,
+    "d": 0.111,
+    "texto": "de"
+   },
+   {
+    "t": 2.564,
+    "d": 0.194,
+    "texto": "sus"
+   },
+   {
+    "t": 2.772,
+    "d": 1.014,
+    "texto": "representantes"
+   }
+  ]
+ },
+ "admin-1": {
+  "huella": "b0a90d4eea6508aeec9aeccb45e5e911d96f88f7",
+  "duracion": 4.08,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.139,
+    "texto": "El"
+   },
+   {
+    "t": 0.258,
+    "d": 0.875,
+    "texto": "administrador"
+   },
+   {
+    "t": 1.147,
+    "d": 0.431,
+    "texto": "tiene"
+   },
+   {
+    "t": 1.592,
+    "d": 0.125,
+    "texto": "el"
+   },
+   {
+    "t": 1.731,
+    "d": 0.319,
+    "texto": "menú"
+   },
+   {
+    "t": 2.064,
+    "d": 1.028,
+    "texto": "Administración"
+   }
+  ]
+ },
+ "admin-2": {
+  "huella": "066e2432006c8c09ae321216bae6ac6f9622a6b5",
+  "duracion": 6.792,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.153,
+    "texto": "En"
+   },
+   {
+    "t": 0.272,
+    "d": 0.569,
+    "texto": "Usuarios"
+   },
+   {
+    "t": 0.856,
+    "d": 0.042,
+    "texto": "y"
+   },
+   {
+    "t": 0.911,
+    "d": 0.625,
+    "texto": "perfiles"
+   },
+   {
+    "t": 1.55,
+    "d": 0.25,
+    "texto": "puede"
+   },
+   {
+    "t": 1.814,
+    "d": 0.431,
+    "texto": "nombrar"
+   },
+   {
+    "t": 2.258,
+    "d": 0.569,
+    "texto": "voceros"
+   },
+   {
+    "t": 3.189,
+    "d": 0.667,
+    "texto": "desactivar"
+   },
+   {
+    "t": 3.869,
+    "d": 0.472,
+    "texto": "cuentas"
+   },
+   {
+    "t": 4.356,
+    "d": 0.069,
+    "texto": "y"
+   },
+   {
+    "t": 4.439,
+    "d": 0.722,
+    "texto": "restablecer"
+   },
+   {
+    "t": 5.175,
+    "d": 0.625,
+    "texto": "claves"
+   }
+  ]
+ },
+ "admin-3": {
+  "huella": "1be34eaa5d4d3804a184405d15a5bf33741ecfbd",
+  "duracion": 7.704,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.139,
+    "texto": "En"
+   },
+   {
+    "t": 0.258,
+    "d": 0.653,
+    "texto": "Respaldos"
+   },
+   {
+    "t": 1.231,
+    "d": 0.139,
+    "texto": "el"
+   },
+   {
+    "t": 1.383,
+    "d": 0.472,
+    "texto": "sistema"
+   },
+   {
+    "t": 1.869,
+    "d": 0.333,
+    "texto": "crea"
+   },
+   {
+    "t": 2.217,
+    "d": 0.236,
+    "texto": "una"
+   },
+   {
+    "t": 2.467,
+    "d": 0.389,
+    "texto": "copia"
+   },
+   {
+    "t": 2.869,
+    "d": 0.319,
+    "texto": "cada"
+   },
+   {
+    "t": 3.203,
+    "d": 0.361,
+    "texto": "siete"
+   },
+   {
+    "t": 3.578,
+    "d": 0.472,
+    "texto": "días"
+   },
+   {
+    "t": 4.369,
+    "d": 0.097,
+    "texto": "y"
+   },
+   {
+    "t": 4.481,
+    "d": 0.417,
+    "texto": "también"
+   },
+   {
+    "t": 4.911,
+    "d": 0.319,
+    "texto": "puedes"
+   },
+   {
+    "t": 5.244,
+    "d": 0.347,
+    "texto": "crear"
+   },
+   {
+    "t": 5.606,
+    "d": 0.208,
+    "texto": "una"
+   },
+   {
+    "t": 5.828,
+    "d": 0.292,
+    "texto": "cuando"
+   },
+   {
+    "t": 6.133,
+    "d": 0.583,
+    "texto": "quieras"
+   }
+  ]
+ },
+ "admin-4": {
+  "huella": "43446f8092b672e70a0cbe2d4444542db5f01cc7",
+  "duracion": 3.552,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.833,
+    "texto": "Descárgalas"
+   },
+   {
+    "t": 0.953,
+    "d": 0.056,
+    "texto": "y"
+   },
+   {
+    "t": 1.022,
+    "d": 0.639,
+    "texto": "guárdalas"
+   },
+   {
+    "t": 1.675,
+    "d": 0.153,
+    "texto": "en"
+   },
+   {
+    "t": 1.842,
+    "d": 0.236,
+    "texto": "otro"
+   },
+   {
+    "t": 2.092,
+    "d": 0.486,
+    "texto": "equipo"
+   }
+  ]
+ },
+ "admin-5": {
+  "huella": "17ae78d3925437ff12d7a4244b289157c7f7ed31",
+  "duracion": 3.6,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.125,
+    "texto": "La"
+   },
+   {
+    "t": 0.244,
+    "d": 0.569,
+    "texto": "Bitácora"
+   },
+   {
+    "t": 0.828,
+    "d": 0.528,
+    "texto": "muestra"
+   },
+   {
+    "t": 1.369,
+    "d": 0.25,
+    "texto": "quién"
+   },
+   {
+    "t": 1.633,
+    "d": 0.292,
+    "texto": "hizo"
+   },
+   {
+    "t": 1.939,
+    "d": 0.153,
+    "texto": "qué"
+   },
+   {
+    "t": 2.106,
+    "d": 0.083,
+    "texto": "y"
+   },
+   {
+    "t": 2.203,
+    "d": 0.417,
+    "texto": "cuándo"
+   }
+  ]
+ },
+ "cierre-1": {
+  "huella": "3f3eaaaefbd95d789573e70955a8e5735b638dd9",
+  "duracion": 6.312,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.361,
+    "texto": "Eso"
+   },
+   {
+    "t": 0.481,
+    "d": 0.236,
+    "texto": "es"
+   },
+   {
+    "t": 0.731,
+    "d": 0.417,
+    "texto": "todo"
+   },
+   {
+    "t": 2.125,
+    "d": 0.153,
+    "texto": "Para"
+   },
+   {
+    "t": 2.292,
+    "d": 0.528,
+    "texto": "empezar"
+   },
+   {
+    "t": 3.194,
+    "d": 0.333,
+    "texto": "crea"
+   },
+   {
+    "t": 3.542,
+    "d": 0.167,
+    "texto": "tu"
+   },
+   {
+    "t": 3.722,
+    "d": 0.361,
+    "texto": "cuenta"
+   },
+   {
+    "t": 4.097,
+    "d": 0.083,
+    "texto": "y"
+   },
+   {
+    "t": 4.194,
+    "d": 0.528,
+    "texto": "explora"
+   },
+   {
+    "t": 4.736,
+    "d": 0.111,
+    "texto": "el"
+   },
+   {
+    "t": 4.861,
+    "d": 0.472,
+    "texto": "sitio"
+   }
+  ]
+ },
+ "cierre-2": {
+  "huella": "3f86ca632553ac0537aa2e4e210d2a2696ef008c",
+  "duracion": 5.184,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.194,
+    "texto": "Si"
+   },
+   {
+    "t": 0.314,
+    "d": 0.222,
+    "texto": "vas"
+   },
+   {
+    "t": 0.55,
+    "d": 0.042,
+    "texto": "a"
+   },
+   {
+    "t": 0.606,
+    "d": 0.208,
+    "texto": "ser"
+   },
+   {
+    "t": 0.828,
+    "d": 0.542,
+    "texto": "vocero"
+   },
+   {
+    "t": 1.731,
+    "d": 0.25,
+    "texto": "pide"
+   },
+   {
+    "t": 1.994,
+    "d": 0.111,
+    "texto": "al"
+   },
+   {
+    "t": 2.119,
+    "d": 0.861,
+    "texto": "administrador"
+   },
+   {
+    "t": 2.994,
+    "d": 0.125,
+    "texto": "que"
+   },
+   {
+    "t": 3.133,
+    "d": 0.431,
+    "texto": "cambie"
+   },
+   {
+    "t": 3.578,
+    "d": 0.125,
+    "texto": "tu"
+   },
+   {
+    "t": 3.717,
+    "d": 0.486,
+    "texto": "perfil"
+   }
+  ]
+ },
+ "cierre-3": {
+  "huella": "dbaf2ce663986ba1c069a371689b9ecbcc16926f",
+  "duracion": 3.72,
+  "palabras": [
+   {
+    "t": 0.106,
+    "d": 0.486,
+    "texto": "Gracias"
+   },
+   {
+    "t": 0.606,
+    "d": 0.167,
+    "texto": "por"
+   },
+   {
+    "t": 0.786,
+    "d": 0.389,
+    "texto": "cuidar"
+   },
+   {
+    "t": 1.189,
+    "d": 0.111,
+    "texto": "la"
+   },
+   {
+    "t": 1.314,
+    "d": 0.472,
+    "texto": "memoria"
+   },
+   {
+    "t": 1.8,
+    "d": 0.125,
+    "texto": "de"
+   },
+   {
+    "t": 1.939,
+    "d": 0.111,
+    "texto": "tu"
+   },
+   {
+    "t": 2.064,
+    "d": 0.667,
+    "texto": "comunidad"
+   }
+  ]
+ }
+}

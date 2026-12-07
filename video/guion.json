@@ -1,0 +1,149 @@
+{
+  "voz": "es-VE-PaolaNeural",
+  "velocidad": "+0%",
+  "escenas": [
+    {
+      "id": "intro", "titulo": "Bienvenida", "sinCapitulo": true,
+      "pasos": [
+        {"texto": "Hola. En este tutorial vas a conocer el sitio web comunitario de la Urbanización José Antonio Anzoátegui.",
+         "vista": {"tipo": "portada"}},
+        {"texto": "Sirve para guardar y consultar la historia, los datos, las noticias y los documentos de la comunidad.",
+         "perfil": "Visitante",
+         "vista": {"tipo": "captura", "img": "inicio"}}
+      ]
+    },
+    {
+      "id": "perfiles", "titulo": "Los cuatro perfiles",
+      "pasos": [
+        {"texto": "Veremos qué puede hacer cada tipo de usuario. Hay cuatro perfiles.", "vista": {"tipo": "perfiles", "activo": -1}},
+        {"texto": "El visitante entra sin cuenta y consulta la información pública.", "vista": {"tipo": "perfiles", "activo": 0}},
+        {"texto": "El consultor es un vecino registrado y ve además los documentos reservados.", "vista": {"tipo": "perfiles", "activo": 1}},
+        {"texto": "El vocero comunal carga y actualiza la información.", "vista": {"tipo": "perfiles", "activo": 2}},
+        {"texto": "Y el administrador, además, gestiona los usuarios y los respaldos.", "vista": {"tipo": "perfiles", "activo": 3}}
+      ]
+    },
+    {
+      "id": "recorrido", "titulo": "Recorrer el sitio", "perfil": "Visitante",
+      "pasos": [
+        {"texto": "En la página de inicio verás el buscador, el número de familias y habitantes, y las últimas noticias.",
+         "vista": {"tipo": "captura", "img": "inicio", "focos": [
+           {"caja": "buscador", "en": "buscador"}, {"caja": "cifras", "en": "familias"}, {"caja": "noticias", "en": "noticias"}]}},
+        {"texto": "En el menú Comunidad están la historia, la infraestructura, las organizaciones y los emprendimientos.",
+         "vista": {"tipo": "captura", "img": "menu_comunidad", "focos": [
+           {"caja": "comunidad", "en": "comunidad", "zoom": 1.5}, {"caja": "historia", "en": "historia", "zoom": 1.5},
+           {"caja": "infraestructura", "en": "infraestructura", "zoom": 1.5}, {"caja": "organizaciones", "en": "organizaciones", "zoom": 1.5},
+           {"caja": "emprendimientos", "en": "emprendimientos", "zoom": 1.5}]}},
+        {"texto": "En Estadísticas se muestran las cifras del censo, sin nombres ni datos personales.",
+         "vista": {"tipo": "captura", "img": "estadisticas", "focos": [
+           {"caja": "cifras", "en": "cifras"}, {"caja": "aviso", "en": "nombres"}]}},
+        {"texto": "En Noticias encontrarás las novedades y los comunicados.",
+         "vista": {"tipo": "captura", "img": "noticias", "focos": [
+           {"caja": "tarjetas", "en": "novedades", "zoom": 1}, {"caja": "comunicado", "en": "comunicados"}]}},
+        {"texto": "Y con Buscar puedes encontrar un negocio, un documento o un lugar escribiendo al menos dos letras.",
+         "vista": {"tipo": "captura", "img": "buscar", "focos": [
+           {"caja": "resultados", "en": "negocio", "zoom": 1}, {"caja": "campo", "en": "escribiendo"}]}}
+      ]
+    },
+    {
+      "id": "cuenta", "titulo": "Crear una cuenta e ingresar", "perfil": "Visitante",
+      "pasos": [
+        {"texto": "Para crear tu cuenta, pulsa Registrarme.",
+         "vista": {"tipo": "captura", "img": "inicio", "focos": [{"caja": "registrarme", "en": "registrarme", "zoom": 1.6}]}},
+        {"texto": "Escribe tu nombre, cédula y correo, elige una clave de al menos ocho caracteres y una pregunta de seguridad.",
+         "vista": {"tipo": "captura", "img": "registro", "focos": [
+           {"caja": "datos", "en": "nombre"}, {"caja": "acceso", "en": "clave"}, {"caja": "seguridad", "en": "pregunta"}]}},
+        {"texto": "Después puedes ingresar con tu cédula o tu correo.",
+         "vista": {"tipo": "captura", "img": "login", "focos": [{"caja": "identificador", "en": "cedula"}]}},
+        {"texto": "Si olvidas la clave, pulsa Olvidé mi clave.",
+         "vista": {"tipo": "captura", "img": "login", "focos": [{"caja": "olvide", "en": "olvide", "zoom": 1.6}]}},
+        {"texto": "Luego responde tu pregunta de seguridad y elige una clave nueva.",
+         "vista": {"tipo": "captura", "img": "recuperar", "focos": [{"caja": "pregunta", "en": "pregunta"}]}},
+        {"texto": "Toda cuenta nueva empieza como consultor.", "perfil": "Consultor",
+         "vista": {"tipo": "captura", "img": "cuenta", "focos": [{"caja": "perfil", "en": "consultor", "zoom": 1.6}]}}
+      ]
+    },
+    {
+      "id": "publicar", "titulo": "Publicar información", "perfil": "Vocero comunal",
+      "pasos": [
+        {"texto": "Si eres vocero, verás botones para agregar contenido.",
+         "vista": {"tipo": "captura", "img": "noticias_vocero", "focos": [{"caja": "nuevo", "en": "botones", "zoom": 1.5}]}},
+        {"texto": "Por ejemplo, en Noticias pulsa Nueva noticia o comunicado, completa el título, el tipo y el texto, y pulsa Guardar.",
+         "vista": {"tipo": "captura", "img": "noticia_form", "focos": [
+           {"caja": "titulo", "en": "titulo"}, {"caja": "tipo", "en": "tipo"}, {"caja": "contenido", "en": "texto"},
+           {"caja": "guardar", "en": "guardar", "zoom": 1.6}]}},
+        {"texto": "Al abrir un registro puedes editarlo o eliminarlo.",
+         "vista": {"tipo": "captura", "img": "noticia_guardada", "focos": [
+           {"caja": "editar", "en": "editarlo", "zoom": 1.6}, {"caja": "eliminar", "en": "eliminarlo", "zoom": 1.6}]}},
+        {"texto": "Antes de borrar, el sistema pide confirmación.",
+         "vista": {"tipo": "captura", "img": "noticia_guardada", "focos": [{"caja": "eliminar", "zoom": 1.6}],
+                   "dialogo": {"texto": "¿Seguro que deseas eliminar este registro? Esta acción no se puede deshacer.", "en": "pide"}}},
+        {"texto": "La infraestructura, las organizaciones y los emprendimientos funcionan igual.",
+         "vista": {"tipo": "captura", "img": "infraestructura", "focos": [{"caja": "nuevo", "en": "funcionan", "zoom": 1.5}]}},
+        {"texto": "La historia se edita sección por sección.",
+         "vista": {"tipo": "captura", "img": "historia", "focos": [{"caja": "seccion", "en": "historia", "zoom": 1}, {"caja": "editar", "en": "seccion", "zoom": 1.5}]}},
+        {"texto": "Recuerda que los teléfonos de negocios y organizaciones son públicos, así que pide autorización.",
+         "vista": {"tipo": "captura", "img": "emprendimiento_form", "focos": [{"caja": "contacto", "en": "telefonos"}]}}
+      ]
+    },
+    {
+      "id": "censo", "titulo": "El censo", "perfil": "Vocero comunal",
+      "pasos": [
+        {"texto": "El menú Censo solo lo ven los voceros y el administrador.",
+         "vista": {"tipo": "captura", "img": "censo", "focos": [{"caja": "menu", "en": "censo", "zoom": 1.6}]}},
+        {"texto": "Para registrar una familia, pulsa Nueva familia.",
+         "vista": {"tipo": "captura", "img": "censo", "focos": [{"caja": "nueva", "en": "nueva", "zoom": 1.6}]}},
+        {"texto": "Indica su nombre, el tipo de vivienda, el número de edificio o tetra, el apartamento, la cantidad de miembros y la situación del documento de propiedad.",
+         "vista": {"tipo": "captura", "img": "censo_form", "focos": [
+           {"caja": "nombre", "en": "nombre"}, {"caja": "vivienda", "en": "vivienda"}, {"caja": "edificio", "en": "edificio"},
+           {"caja": "apartamento", "en": "apartamento"}, {"caja": "miembros", "en": "miembros"}, {"caja": "documento", "en": "documento"}]}},
+        {"texto": "Después de guardar, pulsa Agregar persona por cada integrante.",
+         "vista": {"tipo": "captura", "img": "persona_form", "focos": [{"caja": "nombre", "en": "agregar"}, {"caja": "guardar", "en": "integrante", "zoom": 1.6}]}},
+        {"texto": "El sistema te avisa cuántas faltan.",
+         "vista": {"tipo": "captura", "img": "censo_familia", "focos": [{"caja": "personas", "zoom": 1}, {"caja": "aviso", "en": "avisa"}]}},
+        {"texto": "Puedes buscar y filtrar familias, y exportar los datos para abrirlos en Excel.",
+         "vista": {"tipo": "captura", "img": "censo", "focos": [{"caja": "buscar", "en": "buscar"}, {"caja": "exportar", "en": "exportar", "zoom": 1.5}]}},
+        {"texto": "Son datos personales: guarda esos archivos con cuidado.",
+         "vista": {"tipo": "captura", "img": "censo", "focos": [{"caja": "exportar", "zoom": 1.5}]}}
+      ]
+    },
+    {
+      "id": "documentos", "titulo": "Documentos y galería",
+      "pasos": [
+        {"texto": "En Documentos están las actas, comunicados e informes, para verlos o descargarlos.", "perfil": "Consultor",
+         "vista": {"tipo": "captura", "img": "documentos", "focos": [{"caja": "tarjetas", "en": "actas", "zoom": 1}, {"caja": "botones", "en": "verlos", "zoom": 1.6}]}},
+        {"texto": "El vocero puede subir nuevos y decidir si los ve todo el mundo o solo los usuarios registrados.", "perfil": "Vocero comunal",
+         "vista": {"tipo": "captura", "img": "documento_form", "focos": [{"caja": "archivo", "en": "subir"}, {"caja": "publico", "en": "decidir"}]}},
+        {"texto": "En la Galería se publican fotos y videos.", "perfil": "Visitante",
+         "vista": {"tipo": "captura", "img": "galeria", "focos": [{"caja": "galeria", "en": "fotos", "zoom": 1}]}},
+        {"texto": "A las fotos se les quita automáticamente la ubicación GPS.", "perfil": "Vocero comunal",
+         "vista": {"tipo": "captura", "img": "multimedia_form", "focos": [{"caja": "ayuda", "en": "quita"}]}},
+        {"texto": "No publiques fotos de menores sin permiso de sus representantes.", "perfil": "Vocero comunal",
+         "vista": {"tipo": "captura", "img": "multimedia_form", "focos": [{"caja": "ayuda"}]}}
+      ]
+    },
+    {
+      "id": "admin", "titulo": "Administración", "perfil": "Administrador",
+      "pasos": [
+        {"texto": "El administrador tiene el menú Administración.",
+         "vista": {"tipo": "captura", "img": "admin", "focos": [{"caja": "menu", "en": "menu", "zoom": 1.6}, {"caja": "accesos", "en": "administracion", "zoom": 1}]}},
+        {"texto": "En Usuarios y perfiles puede nombrar voceros, desactivar cuentas y restablecer claves.",
+         "vista": {"tipo": "captura", "img": "usuarios", "focos": [
+           {"caja": "cambiar", "en": "nombrar", "zoom": 1.6}, {"caja": "desactivar", "en": "desactivar", "zoom": 1.6}, {"caja": "restablecer", "en": "restablecer", "zoom": 1.6}]}},
+        {"texto": "En Respaldos, el sistema crea una copia cada siete días, y también puedes crear una cuando quieras.",
+         "vista": {"tipo": "captura", "img": "respaldos", "focos": [{"caja": "texto", "en": "copia"}, {"caja": "crear", "en": "tambien", "zoom": 1.6}]}},
+        {"texto": "Descárgalas y guárdalas en otro equipo.",
+         "vista": {"tipo": "captura", "img": "respaldos", "focos": [{"caja": "descargar", "en": "descargalas", "zoom": 1.6}, {"caja": "recomendacion", "en": "guardalas"}]}},
+        {"texto": "La Bitácora muestra quién hizo qué y cuándo.",
+         "vista": {"tipo": "captura", "img": "bitacora", "focos": [{"caja": "tabla", "en": "muestra", "zoom": 1}]}}
+      ]
+    },
+    {
+      "id": "cierre", "titulo": "Para empezar", "sinCapitulo": true,
+      "pasos": [
+        {"texto": "Eso es todo. Para empezar, crea tu cuenta y explora el sitio.", "vista": {"tipo": "cierre", "fase": 0}},
+        {"texto": "Si vas a ser vocero, pide al administrador que cambie tu perfil.", "vista": {"tipo": "cierre", "fase": 1}},
+        {"texto": "¡Gracias por cuidar la memoria de tu comunidad!", "vista": {"tipo": "cierre", "fase": 2}}
+      ]
+    }
+  ]
+}

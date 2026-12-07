@@ -1,0 +1,713 @@
+{
+ "inicio": {
+  "ancho": 1280,
+  "alto": 1861,
+  "ruta": "inicio/index",
+  "cajas": {
+   "buscador": [
+    108,
+    341,
+    560,
+    48
+   ],
+   "cifras": [
+    72,
+    445,
+    1136,
+    90
+   ],
+   "noticias": [
+    72,
+    948,
+    1136,
+    315
+   ],
+   "registrarme": [
+    1049,
+    13,
+    159,
+    48
+   ],
+   "menu": [
+    72,
+    74,
+    704,
+    48
+   ]
+  }
+ },
+ "menu_comunidad": {
+  "ancho": 1280,
+  "alto": 720,
+  "ruta": "inicio/index",
+  "cajas": {
+   "comunidad": [
+    146,
+    74,
+    137,
+    48
+   ],
+   "submenu": [
+    146,
+    122,
+    240,
+    208
+   ],
+   "historia": [
+    154,
+    130,
+    224,
+    48
+   ],
+   "infraestructura": [
+    154,
+    178,
+    224,
+    48
+   ],
+   "organizaciones": [
+    154,
+    226,
+    224,
+    48
+   ],
+   "emprendimientos": [
+    154,
+    274,
+    224,
+    48
+   ]
+  }
+ },
+ "estadisticas": {
+  "ancho": 1280,
+  "alto": 1775,
+  "ruta": "censo/estadisticas",
+  "cajas": {
+   "cifras": [
+    72,
+    259,
+    1136,
+    90
+   ],
+   "vivienda": [
+    72,
+    366,
+    1136,
+    241
+   ],
+   "edades": [
+    72,
+    952,
+    1136,
+    450
+   ],
+   "aviso": [
+    72,
+    218,
+    1136,
+    26
+   ]
+  }
+ },
+ "noticias": {
+  "ancho": 1280,
+  "alto": 1240,
+  "ruta": "noticias/index",
+  "cajas": {
+   "filtro": [
+    72,
+    224,
+    1136,
+    48
+   ],
+   "comunicado": [
+    456,
+    323,
+    368,
+    285
+   ],
+   "tarjetas": [
+    72,
+    323,
+    1136,
+    560
+   ]
+  }
+ },
+ "buscar": {
+  "ancho": 1280,
+  "alto": 1252,
+  "ruta": "busqueda/index",
+  "cajas": {
+   "campo": [
+    72,
+    226,
+    1136,
+    48
+   ],
+   "resultados": [
+    72,
+    331,
+    1136,
+    548
+   ]
+  }
+ },
+ "registro": {
+  "ancho": 1280,
+  "alto": 1868,
+  "ruta": "auth/registro",
+  "cajas": {
+   "datos": [
+    404,
+    328,
+    472,
+    444
+   ],
+   "acceso": [
+    404,
+    780,
+    472,
+    273
+   ],
+   "seguridad": [
+    404,
+    1061,
+    472,
+    295
+   ],
+   "boton": [
+    404,
+    1364,
+    472,
+    48
+   ]
+  }
+ },
+ "login": {
+  "ancho": 1280,
+  "alto": 1028,
+  "ruta": "auth/login",
+  "cajas": {
+   "identificador": [
+    404,
+    328,
+    472,
+    80
+   ],
+   "olvide": [
+    501,
+    593,
+    124,
+    19
+   ],
+   "tarjeta": [
+    380,
+    154,
+    520,
+    493
+   ]
+  }
+ },
+ "recuperar": {
+  "ancho": 1280,
+  "alto": 1105,
+  "ruta": "auth/recuperarRespuesta",
+  "cajas": {
+   "pregunta": [
+    404,
+    328,
+    472,
+    80
+   ],
+   "tarjeta": [
+    380,
+    154,
+    520,
+    570
+   ]
+  }
+ },
+ "cuenta": {
+  "ancho": 1280,
+  "alto": 1192,
+  "ruta": "auth/cuenta",
+  "cajas": {
+   "perfil": [
+    72,
+    300,
+    552,
+    74
+   ],
+   "usuario": [
+    877,
+    13,
+    226,
+    48
+   ]
+  }
+ },
+ "documentos": {
+  "ancho": 1280,
+  "alto": 1264,
+  "ruta": "repositorio/index",
+  "cajas": {
+   "tarjetas": [
+    72,
+    358,
+    1136,
+    584
+   ],
+   "privado": [
+    456,
+    358,
+    368,
+    284
+   ],
+   "botones": [
+    95,
+    536,
+    326,
+    48
+   ]
+  }
+ },
+ "noticias_vocero": {
+  "ancho": 1280,
+  "alto": 1204,
+  "ruta": "noticias/index",
+  "cajas": {
+   "nuevo": [
+    878,
+    148,
+    330,
+    48
+   ],
+   "tarjetas": [
+    72,
+    323,
+    1136,
+    560
+   ]
+  }
+ },
+ "noticia_form": {
+  "ancho": 1280,
+  "alto": 1224,
+  "ruta": "noticias/nuevo",
+  "cajas": {
+   "titulo": [
+    101,
+    255,
+    802,
+    80
+   ],
+   "tipo": [
+    101,
+    353,
+    391,
+    80
+   ],
+   "contenido": [
+    101,
+    450,
+    802,
+    330
+   ],
+   "guardar": [
+    101,
+    812,
+    149,
+    48
+   ]
+  }
+ },
+ "noticia_guardada": {
+  "ancho": 1280,
+  "alto": 989,
+  "ruta": "noticias/ver",
+  "cajas": {
+   "aviso": [
+    72,
+    144,
+    1136,
+    54
+   ],
+   "editar": [
+    897,
+    285,
+    130,
+    48
+   ],
+   "eliminar": [
+    1037,
+    285,
+    150,
+    48
+   ],
+   "ficha": [
+    72,
+    264,
+    1136,
+    388
+   ]
+  }
+ },
+ "infraestructura": {
+  "ancho": 1280,
+  "alto": 1225,
+  "ruta": "infraestructura/index",
+  "cajas": {
+   "nuevo": [
+    933,
+    148,
+    275,
+    48
+   ],
+   "tarjetas": [
+    72,
+    323,
+    1136,
+    582
+   ]
+  }
+ },
+ "historia": {
+  "ancho": 1280,
+  "alto": 1773,
+  "ruta": "historia/index",
+  "cajas": {
+   "editar": [
+    95,
+    563,
+    659,
+    23
+   ],
+   "seccion": [
+    95,
+    227,
+    1090,
+    413
+   ],
+   "nueva": [
+    895,
+    162,
+    313,
+    48
+   ]
+  }
+ },
+ "emprendimiento_form": {
+  "ancho": 1280,
+  "alto": 1381,
+  "ruta": "emprendimientos/nuevo",
+  "cajas": {
+   "contacto": [
+    101,
+    502,
+    391,
+    131
+   ]
+  }
+ },
+ "censo": {
+  "ancho": 1280,
+  "alto": 1730,
+  "ruta": "censo/index",
+  "cajas": {
+   "menu": [
+    770,
+    74,
+    80,
+    48
+   ],
+   "nueva": [
+    72,
+    232,
+    200,
+    48
+   ],
+   "buscar": [
+    72,
+    308,
+    1136,
+    48
+   ],
+   "exportar": [
+    282,
+    232,
+    595,
+    48
+   ],
+   "tarjetas": [
+    72,
+    407,
+    1136,
+    919
+   ]
+  }
+ },
+ "censo_form": {
+  "ancho": 1280,
+  "alto": 1456,
+  "ruta": "censo/nuevo",
+  "cajas": {
+   "nombre": [
+    101,
+    255,
+    802,
+    108
+   ],
+   "vivienda": [
+    101,
+    381,
+    391,
+    80
+   ],
+   "edificio": [
+    512,
+    381,
+    391,
+    80
+   ],
+   "apartamento": [
+    101,
+    479,
+    391,
+    131
+   ],
+   "miembros": [
+    512,
+    479,
+    391,
+    80
+   ],
+   "documento": [
+    512,
+    628,
+    391,
+    80
+   ],
+   "guardar": [
+    101,
+    1044,
+    149,
+    48
+   ]
+  }
+ },
+ "persona_form": {
+  "ancho": 1280,
+  "alto": 1052,
+  "ruta": "censo/personaNueva",
+  "cajas": {
+   "nombre": [
+    101,
+    303,
+    391,
+    80
+   ],
+   "guardar": [
+    101,
+    640,
+    121,
+    48
+   ]
+  }
+ },
+ "censo_familia": {
+  "ancho": 1280,
+  "alto": 1404,
+  "ruta": "censo/ver",
+  "cajas": {
+   "agregar": [
+    969,
+    709,
+    218,
+    48
+   ],
+   "aviso": [
+    93,
+    771,
+    1094,
+    54
+   ],
+   "tabla": [
+    93,
+    839,
+    1094,
+    193
+   ],
+   "personas": [
+    72,
+    702,
+    1136,
+    365
+   ]
+  }
+ },
+ "documento_form": {
+  "ancho": 1280,
+  "alto": 1217,
+  "ruta": "repositorio/documentoNuevo",
+  "cajas": {
+   "publico": [
+    101,
+    736,
+    622,
+    51
+   ],
+   "archivo": [
+    101,
+    596,
+    622,
+    122
+   ]
+  }
+ },
+ "multimedia_form": {
+  "ancho": 1280,
+  "alto": 1095,
+  "ruta": "repositorio/multimediaNuevo",
+  "cajas": {
+   "ayuda": [
+    101,
+    598,
+    622,
+    68
+   ],
+   "archivo": [
+    101,
+    498,
+    622,
+    167
+   ]
+  }
+ },
+ "galeria": {
+  "ancho": 1280,
+  "alto": 1107,
+  "ruta": "repositorio/galeria",
+  "cajas": {
+   "galeria": [
+    72,
+    325,
+    1136,
+    411
+   ]
+  }
+ },
+ "admin": {
+  "ancho": 1280,
+  "alto": 1395,
+  "ruta": "admin/index",
+  "cajas": {
+   "menu": [
+    845,
+    74,
+    157,
+    48
+   ],
+   "accesos": [
+    72,
+    333,
+    1136,
+    156
+   ],
+   "cifras": [
+    72,
+    226,
+    1136,
+    90
+   ]
+  }
+ },
+ "usuarios": {
+  "ancho": 1280,
+  "alto": 1570,
+  "ruta": "admin/usuarios",
+  "cajas": {
+   "perfil": [
+    840,
+    840,
+    368,
+    409
+   ],
+   "cambiar": [
+    863,
+    992,
+    326,
+    104
+   ],
+   "desactivar": [
+    95,
+    685,
+    144,
+    48
+   ],
+   "restablecer": [
+    95,
+    743,
+    208,
+    48
+   ]
+  }
+ },
+ "respaldos": {
+  "ancho": 1280,
+  "alto": 952,
+  "ruta": "admin/respaldos",
+  "cajas": {
+   "texto": [
+    72,
+    274,
+    1136,
+    51
+   ],
+   "crear": [
+    72,
+    435,
+    239,
+    48
+   ],
+   "descargar": [
+    922,
+    556,
+    140,
+    48
+   ],
+   "recomendacion": [
+    72,
+    341,
+    1136,
+    79
+   ],
+   "tabla": [
+    72,
+    497,
+    1136,
+    120
+   ]
+  }
+ },
+ "bitacora": {
+  "ancho": 1280,
+  "alto": 1518,
+  "ruta": "admin/bitacora",
+  "cajas": {
+   "tabla": [
+    72,
+    377,
+    1136,
+    806
+   ],
+   "buscar": [
+    72,
+    274,
+    1136,
+    48
+   ]
+  }
+ }
+}

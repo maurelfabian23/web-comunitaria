@@ -1,0 +1,21 @@
+{
+  "name": "video-tutorial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "estudio": "remotion studio",
+    "render": "remotion render Tutorial salida/tutorial.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "puppeteer-core": "26.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
